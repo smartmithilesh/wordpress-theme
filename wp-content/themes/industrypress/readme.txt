@@ -34,6 +34,8 @@ No. It uses native WordPress features and has no plugin dependency.
 
 == Customization ==
 
+Under Appearance > IndustryPress Settings, use the Open Theme Settings button to access the WordPress Customizer. The IndustryPress theme card in Appearance > Themes also provides a direct Theme Settings link.
+
 Appearance > Customize includes a primary accent color, breaking-news visibility, featured category, and latest-news article count.
 
 == Changelog ==

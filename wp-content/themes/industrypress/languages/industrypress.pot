@@ -10,3 +10,23 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Domain: industrypress\n"
+
+#: inc/admin.php
+msgid "IndustryPress Settings"
+msgstr ""
+
+#: inc/admin.php
+msgid "Manage the theme with the WordPress Customizer."
+msgstr ""
+
+#: inc/admin.php
+msgid "Open Theme Settings"
+msgstr ""
+
+#: inc/admin.php
+msgid "Theme Settings"
+msgstr ""
+
+#: inc/admin.php
+msgid "You do not have permission to manage theme settings."
+msgstr ""
