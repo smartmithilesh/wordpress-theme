@@ -15,6 +15,8 @@ IndustryPress provides responsive editorial layouts for newsrooms, magazines, an
 
 The theme does not create SEO metadata, schemas, analytics, tracking, custom post types, or independent sitemap functionality. SEO plugins remain responsible for their own metadata and structured data.
 
+Under the WordPress admin main menu, IndustryPress provides a Dashboard and Theme Settings page. The dashboard includes direct links to theme customization, menus, widgets, reading settings, and article management.
+
 == Installation ==
 
 1. Upload the IndustryPress folder to `/wp-content/themes/` or install it through Appearance > Themes.

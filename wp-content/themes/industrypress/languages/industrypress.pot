@@ -30,3 +30,79 @@ msgstr ""
 #: inc/admin.php
 msgid "You do not have permission to manage theme settings."
 msgstr ""
+
+#: inc/admin.php
+msgid "IndustryPress"
+msgstr ""
+
+#: inc/admin.php
+msgid "Dashboard"
+msgstr ""
+
+#: inc/admin.php
+msgid "IndustryPress Dashboard"
+msgstr ""
+
+#: inc/admin.php
+msgid "Configure your news and magazine website."
+msgstr ""
+
+#: inc/admin.php
+msgid "Version"
+msgstr ""
+
+#: inc/admin.php
+msgid "Navigation"
+msgstr ""
+
+#: inc/admin.php
+msgid "Create and assign primary and footer menus."
+msgstr ""
+
+#: inc/admin.php
+msgid "Manage Menus"
+msgstr ""
+
+#: inc/admin.php
+msgid "Widgets"
+msgstr ""
+
+#: inc/admin.php
+msgid "Configure sidebar and footer widget areas."
+msgstr ""
+
+#: inc/admin.php
+msgid "Manage Widgets"
+msgstr ""
+
+#: inc/admin.php
+msgid "Homepage"
+msgstr ""
+
+#: inc/admin.php
+msgid "Choose the page and posts displayed on your website."
+msgstr ""
+
+#: inc/admin.php
+msgid "Reading Settings"
+msgstr ""
+
+#: inc/admin.php
+msgid "Write a new article"
+msgstr ""
+
+#: inc/admin.php
+msgid "Manage articles"
+msgstr ""
+
+#: inc/admin.php
+msgid "Appearance themes"
+msgstr ""
+
+#: inc/admin.php
+msgid "Open Customizer"
+msgstr ""
+
+#: inc/admin.php
+msgid "Theme Dashboard"
+msgstr ""
