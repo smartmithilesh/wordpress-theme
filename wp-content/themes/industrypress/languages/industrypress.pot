@@ -106,3 +106,99 @@ msgstr ""
 #: inc/admin.php
 msgid "Theme Dashboard"
 msgstr ""
+
+#: inc/admin.php
+msgid "IndustryPress workspace"
+msgstr ""
+
+#: inc/admin.php
+msgid "Good morning"
+msgstr ""
+
+#: inc/admin.php
+msgid "Your publication is ready for the next story."
+msgstr ""
+
+#: inc/admin.php
+msgid "View website"
+msgstr ""
+
+#: inc/admin.php
+msgid "Create article"
+msgstr ""
+
+#: inc/admin.php
+msgid "Publication overview"
+msgstr ""
+
+#: inc/admin.php
+msgid "Published"
+msgstr ""
+
+#: inc/admin.php
+msgid "Live articles"
+msgstr ""
+
+#: inc/admin.php
+msgid "Drafts"
+msgstr ""
+
+#: inc/admin.php
+msgid "In progress"
+msgstr ""
+
+#: inc/admin.php
+msgid "Categories"
+msgstr ""
+
+#: inc/admin.php
+msgid "Organized topics"
+msgstr ""
+
+#: inc/admin.php
+msgid "Publishing"
+msgstr ""
+
+#: inc/admin.php
+msgid "Build your publication"
+msgstr ""
+
+#: inc/admin.php
+msgid "Brand & layout"
+msgstr ""
+
+#: inc/admin.php
+msgid "Colors, homepage, ticker, and ads"
+msgstr ""
+
+#: inc/admin.php
+msgid "Sections & widgets"
+msgstr ""
+
+#: inc/admin.php
+msgid "Customize sidebar and footer areas"
+msgstr ""
+
+#: inc/admin.php
+msgid "Set your front page and posts page"
+msgstr ""
+
+#: inc/admin.php
+msgid "System"
+msgstr ""
+
+#: inc/admin.php
+msgid "Theme status"
+msgstr ""
+
+#: inc/admin.php
+msgid "Theme"
+msgstr ""
+
+#: inc/admin.php
+msgid "WordPress"
+msgstr ""
+
+#: inc/admin.php
+msgid "Open Site Health"
+msgstr ""
