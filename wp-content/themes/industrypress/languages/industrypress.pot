@@ -1,204 +1,3331 @@
 # Copyright (C) 2026 Mithilesh Singh
 # This file is distributed under the GPLv2 or later.
+#
 msgid ""
 msgstr ""
-"Project-Id-Version: IndustryPress 1.0.0\n"
+"Project-Id-Version: IndustryPress 1.1.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-15 00:00+0000\n"
+"POT-Creation-Date: 2026-12-16 00:58+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Domain: industrypress\n"
 
-#: inc/admin.php
-msgid "IndustryPress Settings"
+#: 404.php:13
+msgid "Error 404"
 msgstr ""
 
-#: inc/admin.php
-msgid "Manage the theme with the WordPress Customizer."
+#: 404.php:13
+msgid "Page not found"
 msgstr ""
 
-#: inc/admin.php
-msgid "Open Theme Settings"
+#: 404.php:14
+msgid ""
+"The page you requested could not be found. Search or return to the homepage."
 msgstr ""
 
-#: inc/admin.php
-msgid "Theme Settings"
+#: comments.php:12 inc/admin/single-post-settings.php:144
+msgid "Comments"
 msgstr ""
 
-#: inc/admin.php
-msgid "You do not have permission to manage theme settings."
+#. translators: %1$s: number of comments.
+#: comments.php:19
+#, php-format
+msgctxt "comments title"
+msgid "%1$s Comment"
+msgid_plural "%1$s Comments"
+msgstr[0] ""
+msgstr[1] ""
+
+#: comments.php:28
+msgid "Comments are closed."
 msgstr ""
 
-#: inc/admin.php
+#. translators: 1: number of columns with widgets, 2: number of columns.
+#: footer.php:40 inc/admin/advertisement-settings.php:37
+#: inc/admin/dashboard.php:71 inc/admin/dashboard.php:74
+msgid "Footer"
+msgstr ""
+
+#: footer.php:56
+msgid "Back to top"
+msgstr ""
+
+#: header.php:19
+msgid "Skip to content"
+msgstr ""
+
+#: inc/admin/admin-assets.php:43
+msgid "No matching settings"
+msgstr ""
+
+#: inc/admin/admin-assets.php:44
+msgid "You have unsaved changes."
+msgstr ""
+
+#: inc/admin/admin-assets.php:45
+msgid "Default restored. Save to apply."
+msgstr ""
+
+#: inc/admin/admin-assets.php:46 inc/admin/admin-fields.php:308
+msgid "Select image"
+msgstr ""
+
+#: inc/admin/admin-assets.php:47
+msgid "Use this image"
+msgstr ""
+
+#: inc/admin/admin-assets.php:69
+msgid "Remove this section?"
+msgstr ""
+
+#: inc/admin/admin-assets.php:70 inc/admin/homepage-settings.php:471
+msgid "(no title)"
+msgstr ""
+
+#: inc/admin/admin-assets.php:71
+msgid "Section moved."
+msgstr ""
+
+#: inc/admin/admin-fields.php:58
+msgid "Reset every setting on this page to its default value?"
+msgstr ""
+
+#: inc/admin/admin-fields.php:58 inc/admin/dashboard.php:220
+msgid "Reset section"
+msgstr ""
+
+#: inc/admin/admin-fields.php:59
+msgid "Save settings"
+msgstr ""
+
+#: inc/admin/admin-fields.php:138
+msgid "Reset to default"
+msgstr ""
+
+#. translators: %s: setting label.
+#: inc/admin/admin-fields.php:143
+#, php-format
+msgid "Reset %s to its default value"
+msgstr ""
+
+#: inc/admin/admin-fields.php:179 inc/admin/typography-settings.php:124
+msgid "None"
+msgstr ""
+
+#: inc/admin/admin-fields.php:309 inc/admin/homepage-settings.php:481
+msgid "Remove"
+msgstr ""
+
+#: inc/admin/admin-fields.php:325
+msgid "Font family"
+msgstr ""
+
+#: inc/admin/admin-fields.php:326
+msgid "Size (desktop)"
+msgstr ""
+
+#: inc/admin/admin-fields.php:327
+msgid "Size (tablet)"
+msgstr ""
+
+#: inc/admin/admin-fields.php:328
+msgid "Size (mobile)"
+msgstr ""
+
+#: inc/admin/admin-fields.php:329
+msgid "Font weight"
+msgstr ""
+
+#: inc/admin/admin-fields.php:330
+msgid "Line height"
+msgstr ""
+
+#: inc/admin/admin-fields.php:331
+msgid "Letter spacing (em)"
+msgstr ""
+
+#: inc/admin/admin-fields.php:332
+msgid "Text transform"
+msgstr ""
+
+#: inc/admin/admin-fields.php:366
+msgid "Same"
+msgstr ""
+
+#: inc/admin/admin-fields.php:370
+msgid "The quick brown fox jumps over the lazy dog"
+msgstr ""
+
+#: inc/admin/admin-fields.php:383
+msgid ""
+"Apply this preset? It replaces the current site colors, including header and "
+"footer colors. Unsaved changes on this page are discarded."
+msgstr ""
+
+#: inc/admin/admin-menu.php:21 inc/admin/admin-menu.php:55
+msgid "IndustryPress Theme Options"
+msgstr ""
+
+#: inc/admin/admin-menu.php:22 inc/admin/admin-menu.php:90
+#: inc/customizer.php:27
 msgid "IndustryPress"
 msgstr ""
 
-#: inc/admin.php
-msgid "Dashboard"
+#: inc/admin/admin-menu.php:47 inc/admin/color-settings.php:288
+#: inc/admin/settings-api.php:76
+msgid "You do not have permission to manage theme settings."
 msgstr ""
 
-#: inc/admin.php
-msgid "IndustryPress Dashboard"
+#. translators: %s: theme version.
+#: inc/admin/admin-menu.php:65
+#, php-format
+msgid "Version %s"
 msgstr ""
 
-#: inc/admin.php
-msgid "Configure your news and magazine website."
+#: inc/admin/admin-menu.php:74
+msgid "Theme options"
 msgstr ""
 
-#: inc/admin.php
-msgid "Version"
+#: inc/admin/admin-menu.php:98
+msgid "Search settings"
 msgstr ""
 
-#: inc/admin.php
-msgid "Navigation"
+#: inc/admin/admin-menu.php:100
+msgid "Search all settings…"
 msgstr ""
 
-#: inc/admin.php
-msgid "Create and assign primary and footer menus."
+#: inc/admin/admin-menu.php:103 inc/admin/dashboard.php:177
+#: inc/admin/dashboard.php:178 inc/admin/dashboard.php:180
+#: inc/admin/dashboard.php:183 inc/frontend/social.php:71
+msgid "(opens in a new tab)"
 msgstr ""
 
-#: inc/admin.php
-msgid "Manage Menus"
+#: inc/admin/admin-menu.php:103
+msgid "View site"
 msgstr ""
 
-#: inc/admin.php
-msgid "Widgets"
+#: inc/admin/admin-menu.php:158
+msgid "Theme Options"
 msgstr ""
 
-#: inc/admin.php
-msgid "Configure sidebar and footer widget areas."
+#: inc/admin/advertisement-settings.php:29
+msgid "Header banner"
 msgstr ""
 
-#: inc/admin.php
-msgid "Manage Widgets"
+#: inc/admin/advertisement-settings.php:29
+msgid ""
+"Inside the header, where the Advertisement element is placed in the Header "
+"Builder."
 msgstr ""
 
-#: inc/admin.php
+#: inc/admin/advertisement-settings.php:30
+msgid "Above the first homepage section."
+msgstr ""
+
+#: inc/admin/advertisement-settings.php:30
+msgid "Homepage top"
+msgstr ""
+
+#: inc/admin/advertisement-settings.php:31
+msgid "Between homepage sections, repeating every N sections."
+msgstr ""
+
+#: inc/admin/advertisement-settings.php:31
+msgid "Homepage between sections"
+msgstr ""
+
+#: inc/admin/advertisement-settings.php:32
+msgid "Homepage advertisement section"
+msgstr ""
+
+#: inc/admin/advertisement-settings.php:32
+msgid "Inside each Advertisement section added in the Homepage Builder."
+msgstr ""
+
+#: inc/admin/advertisement-settings.php:33
+msgid "At the top of the sidebar."
+msgstr ""
+
+#: inc/admin/advertisement-settings.php:33 inc/admin/archive-settings.php:80
+#: inc/admin/single-post-settings.php:266 sidebar.php:12
+msgid "Sidebar"
+msgstr ""
+
+#: inc/admin/advertisement-settings.php:34
+msgid "Before article content"
+msgstr ""
+
+#: inc/admin/advertisement-settings.php:34
+msgid "Between the article header and the text."
+msgstr ""
+
+#: inc/admin/advertisement-settings.php:35
+msgid "After article content"
+msgstr ""
+
+#: inc/admin/advertisement-settings.php:35
+msgid "After the article text, before tags and the author box."
+msgstr ""
+
+#: inc/admin/advertisement-settings.php:36
+msgid "After a chosen paragraph of the article text."
+msgstr ""
+
+#: inc/admin/advertisement-settings.php:36
+msgid "Between article paragraphs"
+msgstr ""
+
+#: inc/admin/advertisement-settings.php:37
+msgid "Above the footer widgets."
+msgstr ""
+
+#: inc/admin/advertisement-settings.php:103 inc/admin/settings-schema.php:109
+msgid "Advertisement Manager"
+msgstr ""
+
+#: inc/admin/advertisement-settings.php:104
+msgid ""
+"Advertisement code can contain scripts, so WordPress.org treats managing it "
+"as plugin functionality. IndustryPress therefore provides the placements and "
+"the optional, free IndustryPress Toolkit plugin provides the manager. The "
+"theme works fully without it."
+msgstr ""
+
+#: inc/admin/advertisement-settings.php:109
+msgid "Activate IndustryPress Toolkit"
+msgstr ""
+
+#: inc/admin/advertisement-settings.php:112
+msgid ""
+"The IndustryPress Toolkit plugin is not installed. You can still place "
+"banners without it:"
+msgstr ""
+
+#: inc/admin/advertisement-settings.php:114
+msgid "Without the plugin"
+msgstr ""
+
+#: inc/admin/advertisement-settings.php:117
+msgid ""
+"Add an Image or Custom HTML widget to the Header Banner widget area, and "
+"place the Advertisement element in the Header Builder."
+msgstr ""
+
+#: inc/admin/advertisement-settings.php:118
+msgid "Open Widgets"
+msgstr ""
+
+#: inc/admin/advertisement-settings.php:121
+msgid ""
+"Add an Advertisement section in the Homepage Builder and paste banner HTML "
+"into it."
+msgstr ""
+
+#: inc/admin/advertisement-settings.php:122
+msgid "Open Homepage Builder"
+msgstr ""
+
+#: inc/admin/advertisement-settings.php:124
+msgid "Add widgets to the Main Sidebar for sidebar banners."
+msgstr ""
+
+#: inc/admin/advertisement-settings.php:126
+msgid "Placements the theme provides"
+msgstr ""
+
+#: inc/admin/advertisement-settings.php:128
+msgid "Location"
+msgstr ""
+
+#: inc/admin/advertisement-settings.php:128
+msgid "Placement"
+msgstr ""
+
+#: inc/admin/archive-settings.php:20
+msgid "Archive header"
+msgstr ""
+
+#: inc/admin/archive-settings.php:21
+msgid ""
+"Applies to category, tag, author and date archives and to search results."
+msgstr ""
+
+#: inc/admin/archive-settings.php:27
+msgid "Archive title"
+msgstr ""
+
+#: inc/admin/archive-settings.php:32
+msgid "Title prefix"
+msgstr ""
+
+#: inc/admin/archive-settings.php:33
+msgid "Keep prefixes such as \"Category:\" and \"Tag:\" in archive titles."
+msgstr ""
+
+#: inc/admin/archive-settings.php:39
+msgid "Archive description"
+msgstr ""
+
+#: inc/admin/archive-settings.php:40
+msgid ""
+"Category and tag descriptions, and the author biography on author archives."
+msgstr ""
+
+#: inc/admin/archive-settings.php:45
+msgid "Featured category image"
+msgstr ""
+
+#: inc/admin/archive-settings.php:46
+msgid "Show the image set on each category under Posts › Categories."
+msgstr ""
+
+#: inc/admin/archive-settings.php:53
+msgid "Archive listing"
+msgstr ""
+
+#: inc/admin/archive-settings.php:59
+msgid "Grid or list layout"
+msgstr ""
+
+#: inc/admin/archive-settings.php:66 inc/admin/blog-settings.php:72
+#: inc/admin/homepage-settings.php:518
+msgid "Card style"
+msgstr ""
+
+#: inc/admin/archive-settings.php:73 inc/admin/blog-settings.php:79
+msgid "Number of columns"
+msgstr ""
+
+#: inc/admin/archive-settings.php:86 inc/admin/blog-settings.php:92
+msgid "Posts per page"
+msgstr ""
+
+#: inc/admin/archive-settings.php:87 inc/admin/blog-settings.php:93
+msgid "0 uses \"Blog pages show at most\" from Settings › Reading."
+msgstr ""
+
+#: inc/admin/archive-settings.php:94
+msgid "Pagination"
+msgstr ""
+
+#: inc/admin/archive-settings.php:100
+msgid "Post metadata"
+msgstr ""
+
+#: inc/admin/archive-settings.php:138 inc/admin/archive-settings.php:154
+msgid "Category image"
+msgstr ""
+
+#: inc/admin/archive-settings.php:140 inc/admin/archive-settings.php:157
+msgid ""
+"Shown at the top of the category archive when enabled in IndustryPress › "
+"Archive Settings."
+msgstr ""
+
+#: inc/admin/blog-settings.php:19 inc/admin/homepage-settings.php:178
+msgid "Grid"
+msgstr ""
+
+#: inc/admin/blog-settings.php:20 inc/admin/homepage-settings.php:179
+msgid "List"
+msgstr ""
+
+#: inc/admin/blog-settings.php:21
+msgid "First post featured, then grid"
+msgstr ""
+
+#: inc/admin/blog-settings.php:31 inc/admin/blog-settings.php:41
+msgid "Use Layout Settings default"
+msgstr ""
+
+#: inc/admin/blog-settings.php:52
+msgid "Blog page layout"
+msgstr ""
+
+#: inc/admin/blog-settings.php:53
+msgid ""
+"Applies to the posts page set in Settings › Reading (or the front page when "
+"it shows latest posts and the homepage builder is off)."
+msgstr ""
+
+#: inc/admin/blog-settings.php:59
+msgid "Blog page title"
+msgstr ""
+
+#: inc/admin/blog-settings.php:60
+msgid "Shown when the posts page has no page of its own. Leave empty to hide."
+msgstr ""
+
+#: inc/admin/blog-settings.php:61 inc/admin/homepage-settings.php:56
+#: inc/admin/homepage-settings.php:60
+msgid "Latest News"
+msgstr ""
+
+#: inc/admin/blog-settings.php:65
+msgid "Default post listing"
+msgstr ""
+
+#: inc/admin/blog-settings.php:86 inc/admin/single-post-settings.php:48
+msgid "Sidebar position"
+msgstr ""
+
+#: inc/admin/blog-settings.php:100
+msgid "Pagination style"
+msgstr ""
+
+#: inc/admin/blog-settings.php:108
+msgid "Post information"
+msgstr ""
+
+#: inc/admin/blog-settings.php:114
+msgid "Metadata visibility"
+msgstr ""
+
+#: inc/admin/blog-settings.php:115
+msgid "Category display, dates, author and more on each post in the listing."
+msgstr ""
+
+#: inc/admin/blog-settings.php:121
+msgid "Tag display"
+msgstr ""
+
+#: inc/admin/blog-settings.php:126
+msgid "Excerpt length"
+msgstr ""
+
+#: inc/admin/blog-settings.php:127
+msgid ""
+"Words in automatic excerpts, site-wide. Hand-written excerpts are not "
+"shortened."
+msgstr ""
+
+#: inc/admin/blog-settings.php:131
+msgid "words"
+msgstr ""
+
+#: inc/admin/blog-settings.php:135
+msgid "Featured image size"
+msgstr ""
+
+#: inc/admin/blog-settings.php:136
+msgid ""
+"Which generated size is offered first. Browsers still pick the best size "
+"from the responsive set."
+msgstr ""
+
+#: inc/admin/blog-settings.php:139
+msgid "Card (640×420)"
+msgstr ""
+
+#: inc/admin/blog-settings.php:140
+msgid "Wide (960×620)"
+msgstr ""
+
+#: inc/admin/blog-settings.php:141
+msgid "Medium large"
+msgstr ""
+
+#: inc/admin/blog-settings.php:142
+msgid "Large"
+msgstr ""
+
+#: inc/admin/color-settings.php:23
+msgid "Newsroom red"
+msgstr ""
+
+#: inc/admin/color-settings.php:43
+msgid "Ocean blue"
+msgstr ""
+
+#: inc/admin/color-settings.php:63
+msgid "Forest green"
+msgstr ""
+
+#: inc/admin/color-settings.php:83
+msgid "Graphite"
+msgstr ""
+
+#: inc/admin/color-settings.php:103
+msgid "Midnight (dark)"
+msgstr ""
+
+#: inc/admin/color-settings.php:108
+msgid "Ink (dark)"
+msgstr ""
+
+#: inc/admin/color-settings.php:175
+msgid "Color scheme"
+msgstr ""
+
+#: inc/admin/color-settings.php:176
+msgid ""
+"Applying a preset immediately sets every color on this page plus the header "
+"and footer colors. Fine-tune afterwards."
+msgstr ""
+
+#: inc/admin/color-settings.php:182
+msgid "Preset color schemes"
+msgstr ""
+
+#: inc/admin/color-settings.php:186
+msgid "Light and dark mode"
+msgstr ""
+
+#: inc/admin/color-settings.php:187
+msgid ""
+"\"Follow device setting\" uses your colors normally and the built-in dark "
+"palette for visitors whose device is set to dark mode."
+msgstr ""
+
+#: inc/admin/color-settings.php:190
+msgid "Always use the colors below"
+msgstr ""
+
+#: inc/admin/color-settings.php:191
+msgid "Follow device setting (light / dark)"
+msgstr ""
+
+#: inc/admin/color-settings.php:199
+msgid "Brand colors"
+msgstr ""
+
+#: inc/admin/color-settings.php:203
+msgid "Category labels, highlights and active states."
+msgstr ""
+
+#: inc/admin/color-settings.php:203
+msgid "Primary color"
+msgstr ""
+
+#: inc/admin/color-settings.php:204
+msgid "Secondary color"
+msgstr ""
+
+#: inc/admin/color-settings.php:204
+msgid "Strong rules, buttons and the breaking news bar."
+msgstr ""
+
+#: inc/admin/color-settings.php:205
+msgid "Accent color"
+msgstr ""
+
+#: inc/admin/color-settings.php:205
+msgid "Secondary highlights such as badges."
+msgstr ""
+
+#: inc/admin/color-settings.php:210
+msgid "Backgrounds & text"
+msgstr ""
+
+#: inc/admin/color-settings.php:214
+msgid "Body background"
+msgstr ""
+
+#: inc/admin/color-settings.php:215
+msgid "Behind articles, cards and widgets."
+msgstr ""
+
+#: inc/admin/color-settings.php:215
+msgid "Content background"
+msgstr ""
+
+#: inc/admin/color-settings.php:216
+msgid "Soft surface"
+msgstr ""
+
+#: inc/admin/color-settings.php:216
+msgid "Subtle panels such as the author box and tags."
+msgstr ""
+
+#: inc/admin/color-settings.php:217 inc/admin/homepage-settings.php:536
+msgid "Text color"
+msgstr ""
+
+#: inc/admin/color-settings.php:218
+msgid "Dates, captions and secondary text."
+msgstr ""
+
+#: inc/admin/color-settings.php:218
+msgid "Muted text color"
+msgstr ""
+
+#: inc/admin/color-settings.php:219
+msgid "Border color"
+msgstr ""
+
+#: inc/admin/color-settings.php:222
+msgid "Header and footer background"
+msgstr ""
+
+#: inc/admin/color-settings.php:223
+msgid "Header and footer colors are set in their builders."
+msgstr ""
+
+#: inc/admin/color-settings.php:224
+msgid "Open Header Builder"
+msgstr ""
+
+#: inc/admin/color-settings.php:230
+msgid "Links & buttons"
+msgstr ""
+
+#: inc/admin/color-settings.php:234
+msgid "Link color"
+msgstr ""
+
+#: inc/admin/color-settings.php:234
+msgid "Links inside article text."
+msgstr ""
+
+#: inc/admin/color-settings.php:235
+msgid "Link hover color"
+msgstr ""
+
+#: inc/admin/color-settings.php:238
+msgid "Link hover styling"
+msgstr ""
+
+#: inc/admin/color-settings.php:241
+msgid "Always underlined"
+msgstr ""
+
+#: inc/admin/color-settings.php:242
+msgid "Underline on hover"
+msgstr ""
+
+#: inc/admin/color-settings.php:243
+msgid "Color change only"
+msgstr ""
+
+#: inc/admin/color-settings.php:248
+msgid "Button background"
+msgstr ""
+
+#: inc/admin/color-settings.php:249
+msgid "Leave empty to use the secondary color."
+msgstr ""
+
+#: inc/admin/color-settings.php:255
+msgid "Button text color"
+msgstr ""
+
+#: inc/admin/color-settings.php:260
+msgid "Button styling"
+msgstr ""
+
+#: inc/admin/color-settings.php:263
+msgid "Solid"
+msgstr ""
+
+#: inc/admin/color-settings.php:264
+msgid "Outline"
+msgstr ""
+
+#: inc/admin/color-settings.php:269
+msgid "Button corner radius"
+msgstr ""
+
+#: inc/admin/color-settings.php:270
+msgid "0 for square corners, 999 for pill buttons."
+msgstr ""
+
+#. translators: 1: enabled sections, 2: total sections.
+#: inc/admin/dashboard.php:45 inc/admin/dashboard.php:47
+#: inc/admin/dashboard.php:50
 msgid "Homepage"
 msgstr ""
 
-#: inc/admin.php
-msgid "Choose the page and posts displayed on your website."
+#: inc/admin/dashboard.php:45
+msgid "The homepage builder is off. The front page follows Settings › Reading."
 msgstr ""
 
-#: inc/admin.php
-msgid "Reading Settings"
+#: inc/admin/dashboard.php:47
+msgid "No homepage sections are enabled."
 msgstr ""
 
-#: inc/admin.php
-msgid "Write a new article"
+#: inc/admin/dashboard.php:50
+#, php-format
+msgid "%1$d of %2$d section enabled."
+msgid_plural "%1$d of %2$d sections enabled."
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/admin/dashboard.php:53
+msgid "Edit homepage"
 msgstr ""
 
-#: inc/admin.php
-msgid "Manage articles"
+#: inc/admin/dashboard.php:57
+msgid "no logo and the site title is hidden"
 msgstr ""
 
-#: inc/admin.php
-msgid "Appearance themes"
+#: inc/admin/dashboard.php:60
+msgid "no menu is assigned to Primary Navigation"
 msgstr ""
 
-#: inc/admin.php
-msgid "Open Customizer"
+#: inc/admin/dashboard.php:64
+#, php-format
+msgid "%s."
 msgstr ""
 
-#: inc/admin.php
-msgid "Theme Dashboard"
+#. translators: %s: list of issues.
+#. translators: %d: number of elements.
+#: inc/admin/dashboard.php:64 inc/admin/dashboard.php:66
+msgid "Header"
 msgstr ""
 
-#: inc/admin.php
-msgid "IndustryPress workspace"
+#: inc/admin/dashboard.php:66
+#, php-format
+msgid "%d element placed, primary menu assigned."
+msgid_plural "%d elements placed, primary menu assigned."
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/admin/dashboard.php:68
+msgid "Assign menus"
 msgstr ""
 
-#: inc/admin.php
-msgid "Good morning"
+#: inc/admin/dashboard.php:68 inc/admin/dashboard.php:100
+msgid "Configure header"
 msgstr ""
 
-#: inc/admin.php
-msgid "Your publication is ready for the next story."
+#: inc/admin/dashboard.php:71
+msgid "The footer is turned off."
 msgstr ""
 
-#: inc/admin.php
-msgid "View website"
+#: inc/admin/dashboard.php:74
+#, php-format
+msgid "%1$d of %2$d widget columns have widgets."
 msgstr ""
 
-#: inc/admin.php
-msgid "Create article"
+#: inc/admin/dashboard.php:77
+msgid "Add widgets"
 msgstr ""
 
-#: inc/admin.php
-msgid "Publication overview"
+#: inc/admin/dashboard.php:77 inc/admin/dashboard.php:101
+msgid "Configure footer"
 msgstr ""
 
-#: inc/admin.php
-msgid "Published"
+#: inc/admin/dashboard.php:79 inc/admin/general-settings.php:32
+msgid "Boxed"
 msgstr ""
 
-#: inc/admin.php
-msgid "Live articles"
+#: inc/admin/dashboard.php:79 inc/admin/general-settings.php:31
+msgid "Full width"
 msgstr ""
 
-#: inc/admin.php
-msgid "Drafts"
+#: inc/admin/dashboard.php:82
+#, php-format
+msgid "%1$s, %2$dpx wide, sidebar: %3$s."
 msgstr ""
 
-#: inc/admin.php
-msgid "In progress"
+#. translators: 1: Boxed or Full width, 2: width in pixels, 3: sidebar position.
+#: inc/admin/dashboard.php:82
+msgid "Active layout"
 msgstr ""
 
-#: inc/admin.php
-msgid "Categories"
+#: inc/admin/dashboard.php:82
+msgid "Change layout"
 msgstr ""
 
-#: inc/admin.php
-msgid "Organized topics"
+#: inc/admin/dashboard.php:85
+msgid "Active: Advertisement Manager and share buttons are available."
 msgstr ""
 
-#: inc/admin.php
-msgid "Publishing"
+#: inc/admin/dashboard.php:85 inc/admin/dashboard.php:86
+#: inc/admin/dashboard.php:259
+msgid "IndustryPress Toolkit"
 msgstr ""
 
-#: inc/admin.php
-msgid "Build your publication"
+#: inc/admin/dashboard.php:85 inc/admin/dashboard.php:102
+msgid "Manage advertisements"
 msgstr ""
 
-#: inc/admin.php
-msgid "Brand & layout"
+#: inc/admin/dashboard.php:86
+msgid "Learn more"
 msgstr ""
 
-#: inc/admin.php
-msgid "Colors, homepage, ticker, and ads"
+#: inc/admin/dashboard.php:86
+msgid ""
+"Optional plugin, not active. Needed only for the Advertisement Manager and "
+"share buttons."
 msgstr ""
 
-#: inc/admin.php
-msgid "Sections & widgets"
+#: inc/admin/dashboard.php:98 inc/admin/dashboard.php:130
+msgid "Customize website"
 msgstr ""
 
-#: inc/admin.php
-msgid "Customize sidebar and footer areas"
+#: inc/admin/dashboard.php:98
+msgid "Live preview of colors, layout and identity"
 msgstr ""
 
-#: inc/admin.php
-msgid "Set your front page and posts page"
+#: inc/admin/dashboard.php:99
+msgid "Add, reorder and configure sections"
 msgstr ""
 
-#: inc/admin.php
-msgid "System"
+#: inc/admin/dashboard.php:99
+msgid "Edit homepage settings"
 msgstr ""
 
-#: inc/admin.php
-msgid "Theme status"
+#: inc/admin/dashboard.php:100
+msgid "Drag-and-drop header builder"
 msgstr ""
 
-#: inc/admin.php
-msgid "Theme"
+#: inc/admin/dashboard.php:101
+msgid "Columns, copyright and colors"
 msgstr ""
 
-#: inc/admin.php
-msgid "WordPress"
+#: inc/admin/dashboard.php:102
+msgid "Header, homepage, article and sidebar placements"
 msgstr ""
 
-#: inc/admin.php
-msgid "Open Site Health"
+#: inc/admin/dashboard.php:103 inc/admin/import-export.php:163
+#: inc/admin/import-export.php:178
+msgid "Import settings"
+msgstr ""
+
+#: inc/admin/dashboard.php:103
+msgid "Restore from a JSON export"
+msgstr ""
+
+#: inc/admin/dashboard.php:106
+msgid "Configured"
+msgstr ""
+
+#: inc/admin/dashboard.php:107
+msgid "Needs attention"
+msgstr ""
+
+#: inc/admin/dashboard.php:108
+msgid "Off"
+msgstr ""
+
+#: inc/admin/dashboard.php:114
+msgid "Active theme"
+msgstr ""
+
+#: inc/admin/dashboard.php:119
+msgid "Active as the site theme."
+msgstr ""
+
+#. translators: %s: child theme name.
+#: inc/admin/dashboard.php:122
+#, php-format
+msgid "Active through the child theme %s."
+msgstr ""
+
+#: inc/admin/dashboard.php:131 inc/admin/import-export.php:150
+msgid "Export settings"
+msgstr ""
+
+#: inc/admin/dashboard.php:135
+msgid "Quick actions"
+msgstr ""
+
+#: inc/admin/dashboard.php:147
+msgid "Configuration status"
+msgstr ""
+
+#: inc/admin/dashboard.php:164
+msgid "Available tools"
+msgstr ""
+
+#: inc/admin/dashboard.php:166
+msgid "Import / export settings"
+msgstr ""
+
+#: inc/admin/dashboard.php:167
+msgid "Reset sections or all settings"
+msgstr ""
+
+#: inc/admin/dashboard.php:168
+msgid "Menus"
+msgstr ""
+
+#: inc/admin/dashboard.php:169
+msgid "Widgets"
+msgstr ""
+
+#: inc/admin/dashboard.php:170
+msgid "Site Health"
+msgstr ""
+
+#: inc/admin/dashboard.php:174
+msgid "Documentation & support"
+msgstr ""
+
+#: inc/admin/dashboard.php:176
+msgid "IndustryPress documentation"
+msgstr ""
+
+#: inc/admin/dashboard.php:177
+msgid "WordPress guide: menus"
+msgstr ""
+
+#: inc/admin/dashboard.php:178
+msgid "WordPress guide: widgets"
+msgstr ""
+
+#: inc/admin/dashboard.php:180
+msgid "Theme homepage"
+msgstr ""
+
+#: inc/admin/dashboard.php:183
+msgid "Theme support (author site)"
+msgstr ""
+
+#: inc/admin/dashboard.php:203
+msgid "Reset a section"
+msgstr ""
+
+#: inc/admin/dashboard.php:204
+msgid ""
+"Restore the default values of one dashboard page. Other pages are not "
+"changed."
+msgstr ""
+
+#: inc/admin/dashboard.php:211
+msgid "Section to reset"
+msgstr ""
+
+#: inc/admin/dashboard.php:220
+msgid "Reset the selected section to its defaults?"
+msgstr ""
+
+#: inc/admin/dashboard.php:226 inc/admin/dashboard.php:234
+msgid "Reset all settings"
+msgstr ""
+
+#: inc/admin/dashboard.php:227
+msgid ""
+"Restore every IndustryPress setting to its default value. Posts, menus, "
+"widgets and images are not affected. Consider exporting first."
+msgstr ""
+
+#: inc/admin/dashboard.php:233
+msgid "I understand all theme settings will be reset."
+msgstr ""
+
+#: inc/admin/dashboard.php:240
+msgid "Backup"
+msgstr ""
+
+#: inc/admin/dashboard.php:241
+msgid "Download or restore all settings as JSON."
+msgstr ""
+
+#: inc/admin/dashboard.php:244
+msgid "Open Import / Export"
+msgstr ""
+
+#: inc/admin/dashboard.php:249
+msgid "Environment"
+msgstr ""
+
+#: inc/admin/dashboard.php:250
+msgid "Useful when asking for support. Read from this server."
+msgstr ""
+
+#: inc/admin/dashboard.php:255
+msgid "Theme version"
+msgstr ""
+
+#: inc/admin/dashboard.php:256
+msgid "WordPress version"
+msgstr ""
+
+#: inc/admin/dashboard.php:257
+msgid "PHP version"
+msgstr ""
+
+#: inc/admin/dashboard.php:258
+msgid "Child theme"
+msgstr ""
+
+#: inc/admin/dashboard.php:258
+msgid "No"
+msgstr ""
+
+#: inc/admin/dashboard.php:259
+msgid "Not active"
+msgstr ""
+
+#: inc/admin/dashboard.php:260
+msgid "Settings size"
+msgstr ""
+
+#: inc/admin/dashboard.php:275
+msgid "Getting started"
+msgstr ""
+
+#: inc/admin/dashboard.php:277
+msgid "Set your logo and site icon in Appearance › Customize › Site Identity."
+msgstr ""
+
+#: inc/admin/dashboard.php:278
+msgid ""
+"Create menus in Appearance › Menus and assign them to the Primary, Secondary "
+"and Footer Navigation locations."
+msgstr ""
+
+#: inc/admin/dashboard.php:279
+msgid ""
+"Build the front page in Homepage Builder. It replaces the front page whether "
+"Settings › Reading shows latest posts or a static page."
+msgstr ""
+
+#: inc/admin/dashboard.php:280
+msgid "Choose colors and fonts in Colors & Styling and Typography."
+msgstr ""
+
+#: inc/admin/dashboard.php:284
+msgid "Saving and resetting"
+msgstr ""
+
+#: inc/admin/dashboard.php:286
+msgid ""
+"Each page saves only its own settings. A message confirms the save, and "
+"invalid values are reported and left unchanged."
+msgstr ""
+
+#: inc/admin/dashboard.php:287
+msgid ""
+"The circular arrow next to a setting restores its default in the form; save "
+"to keep it. \"Reset section\" restores a whole page immediately."
+msgstr ""
+
+#: inc/admin/dashboard.php:288
+msgid ""
+"Settings marked for live preview also appear in Appearance › Customize › "
+"IndustryPress."
+msgstr ""
+
+#: inc/admin/dashboard.php:292 inc/admin/settings-schema.php:64
+msgid "Header Builder"
+msgstr ""
+
+#: inc/admin/dashboard.php:294
+msgid ""
+"Drag elements between the left, center and right zones of each row, or use "
+"an element's Move menu with the keyboard."
+msgstr ""
+
+#: inc/admin/dashboard.php:295
+msgid "The device buttons on an element hide it on desktop, tablet or mobile."
+msgstr ""
+
+#: inc/admin/dashboard.php:296
+msgid ""
+"Phones use the Mobile header layout. Choose \"Builder rows\" to use your "
+"builder layout on phones too."
+msgstr ""
+
+#: inc/admin/dashboard.php:300 inc/admin/settings-schema.php:74
+msgid "Homepage Builder"
+msgstr ""
+
+#: inc/admin/dashboard.php:302
+msgid ""
+"Popular, Trending and Most Commented are ranked by comment count; the theme "
+"does not track visits."
+msgstr ""
+
+#: inc/admin/dashboard.php:303
+msgid ""
+"Editor's Picks and Sponsored sections show posts with a tag (editors-pick "
+"and sponsored by default)."
+msgstr ""
+
+#: inc/admin/dashboard.php:304
+msgid "Video News shows posts using the Video post format."
+msgstr ""
+
+#: inc/admin/dashboard.php:305
+msgid "\"Do not repeat posts\" stops a story appearing in two sections."
+msgstr ""
+
+#: inc/admin/dashboard.php:309
+msgid "Per-post options"
+msgstr ""
+
+#: inc/admin/dashboard.php:311
+msgid ""
+"The \"IndustryPress layout\" box in the post editor overrides the article "
+"layout and sidebar for one post."
+msgstr ""
+
+#: inc/admin/dashboard.php:312
+msgid ""
+"Categories can have an image (Posts › Categories), shown on the category "
+"archive."
+msgstr ""
+
+#: inc/admin/dashboard.php:316
+msgid "Advertisements and sharing"
+msgstr ""
+
+#: inc/admin/dashboard.php:318
+msgid ""
+"The theme provides advertisement placements and a Header Banner widget area. "
+"Script-based ad code and share buttons are handled by the optional "
+"IndustryPress Toolkit plugin."
+msgstr ""
+
+#: inc/admin/dashboard.php:319
+msgid ""
+"Developers can output content at any placement with the "
+"industrypress_ad_slot action."
+msgstr ""
+
+#: inc/admin/dashboard.php:323
+msgid "Privacy"
+msgstr ""
+
+#: inc/admin/dashboard.php:325
+msgid ""
+"IndustryPress makes no external requests, loads no third-party fonts or "
+"scripts and collects no data."
+msgstr ""
+
+#. translators: 1: number of columns, 2: column proportions such as 2-1-1.
+#: inc/admin/footer-settings.php:44
+#, php-format
+msgid "%1$d column (%2$s)"
+msgid_plural "%1$d columns (%2$s)"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/admin/footer-settings.php:48
+msgid "Footer layout"
+msgstr ""
+
+#: inc/admin/footer-settings.php:49
+msgid ""
+"Choose the widget column layout. Each column is a widget area under "
+"Appearance › Widgets."
+msgstr ""
+
+#: inc/admin/footer-settings.php:55
+msgid "Enable footer"
+msgstr ""
+
+#: inc/admin/footer-settings.php:56
+msgid "Turn off to hide the whole footer, including the copyright bar."
+msgstr ""
+
+#: inc/admin/footer-settings.php:62
+msgid "Footer widget areas"
+msgstr ""
+
+#: inc/admin/footer-settings.php:63
+msgid ""
+"Show the widget columns. Empty columns keep their space so the layout stays "
+"aligned."
+msgstr ""
+
+#: inc/admin/footer-settings.php:69
+msgid "Footer columns"
+msgstr ""
+
+#: inc/admin/footer-settings.php:77
+msgid "Widget area vertical padding"
+msgstr ""
+
+#: inc/admin/footer-settings.php:88
+msgid "Copyright bar"
+msgstr ""
+
+#: inc/admin/footer-settings.php:89
+msgid "The bottom row with copyright text, footer navigation and social links."
+msgstr ""
+
+#: inc/admin/footer-settings.php:95
+msgid "Copyright text"
+msgstr ""
+
+#: inc/admin/footer-settings.php:96
+msgid ""
+"Use {year} for the current year and {site} for the site title. Links and "
+"basic formatting are allowed. Leave empty for \"© {year} {site}\"."
+msgstr ""
+
+#: inc/admin/footer-settings.php:101
+msgid "Footer navigation"
+msgstr ""
+
+#: inc/admin/footer-settings.php:102
+msgid "Show the menu assigned to the Footer Navigation location."
+msgstr ""
+
+#: inc/admin/footer-settings.php:107
+msgid "Copyright bar alignment"
+msgstr ""
+
+#: inc/admin/footer-settings.php:110
+msgid "Spread out"
+msgstr ""
+
+#: inc/admin/footer-settings.php:111
+msgid "Centered"
+msgstr ""
+
+#: inc/admin/footer-settings.php:116
+msgid "Social media links"
+msgstr ""
+
+#: inc/admin/footer-settings.php:117
+msgid ""
+"Footer social icons are switched on in Social Media › Footer visibility."
+msgstr ""
+
+#: inc/admin/footer-settings.php:118 inc/admin/single-post-settings.php:166
+msgid "Open Social Media settings"
+msgstr ""
+
+#: inc/admin/footer-settings.php:122 inc/admin/general-settings.php:128
+msgid "Back-to-top button"
+msgstr ""
+
+#: inc/admin/footer-settings.php:123
+msgid ""
+"The back-to-top button is site-wide and is set in General Settings › "
+"Behavior."
+msgstr ""
+
+#: inc/admin/footer-settings.php:124
+msgid "Open General Settings"
+msgstr ""
+
+#: inc/admin/footer-settings.php:130
+msgid "Footer colors"
+msgstr ""
+
+#: inc/admin/footer-settings.php:136
+msgid "Footer background"
+msgstr ""
+
+#: inc/admin/footer-settings.php:142
+msgid "Footer text color"
+msgstr ""
+
+#: inc/admin/footer-settings.php:148
+msgid "Footer widget title color"
+msgstr ""
+
+#: inc/admin/footer-settings.php:153
+msgid "Footer link color"
+msgstr ""
+
+#: inc/admin/footer-settings.php:158
+msgid "Copyright bar background"
+msgstr ""
+
+#: inc/admin/footer-settings.php:159
+msgid "Leave empty to use the footer background."
+msgstr ""
+
+#: inc/admin/general-settings.php:20 inc/admin/general-settings.php:27
+msgid "Site layout"
+msgstr ""
+
+#: inc/admin/general-settings.php:21
+msgid "Overall page frame and widths. Widths are in pixels."
+msgstr ""
+
+#: inc/admin/general-settings.php:28
+msgid "Boxed places the whole site in a centered frame on a background color."
+msgstr ""
+
+#: inc/admin/general-settings.php:38
+msgid "Boxed layout background"
+msgstr ""
+
+#: inc/admin/general-settings.php:45
+msgid "Website maximum width"
+msgstr ""
+
+#: inc/admin/general-settings.php:46
+msgid "Maximum width of the content container."
+msgstr ""
+
+#: inc/admin/general-settings.php:55
+msgid "Main content width"
+msgstr ""
+
+#: inc/admin/general-settings.php:56
+msgid ""
+"Maximum width of article text, for comfortable reading. Also sets the block "
+"editor content width."
+msgstr ""
+
+#: inc/admin/general-settings.php:65
+msgid "Sidebar width"
+msgstr ""
+
+#: inc/admin/general-settings.php:74
+msgid "Default sidebar position"
+msgstr ""
+
+#: inc/admin/general-settings.php:75
+msgid ""
+"Used by pages, and by blog, archive and single posts when they are set to "
+"\"Use general setting\"."
+msgstr ""
+
+#: inc/admin/general-settings.php:84
+msgid "Spacing & shape"
+msgstr ""
+
+#: inc/admin/general-settings.php:85
+msgid "Global design tokens shared by every component."
+msgstr ""
+
+#: inc/admin/general-settings.php:91
+msgid "Main container spacing"
+msgstr ""
+
+#: inc/admin/general-settings.php:92
+msgid "Inner padding on the left and right of the container on desktop."
+msgstr ""
+
+#: inc/admin/general-settings.php:100
+msgid "Global spacing"
+msgstr ""
+
+#: inc/admin/general-settings.php:101
+msgid "Base gap between cards, sections and widgets."
+msgstr ""
+
+#: inc/admin/general-settings.php:110
+msgid "Global border radius"
+msgstr ""
+
+#: inc/admin/general-settings.php:121
+msgid "Behavior"
+msgstr ""
+
+#: inc/admin/general-settings.php:122
+msgid "Site-wide interface behavior."
+msgstr ""
+
+#: inc/admin/general-settings.php:129
+msgid ""
+"A button in the lower corner that returns to the top of the page after "
+"scrolling."
+msgstr ""
+
+#: inc/admin/general-settings.php:134
+msgid "Sticky sidebar"
+msgstr ""
+
+#: inc/admin/general-settings.php:135
+msgid ""
+"Keep the sidebar in view while scrolling long articles (desktop only). The "
+"sticky header is configured in the Header Builder."
+msgstr ""
+
+#: inc/admin/general-settings.php:140
+msgid "Responsive layout behavior"
+msgstr ""
+
+#: inc/admin/general-settings.php:141
+msgid "When the sidebar moves below the content."
+msgstr ""
+
+#: inc/admin/general-settings.php:144
+msgid "On tablets and phones (below 1025px)"
+msgstr ""
+
+#: inc/admin/general-settings.php:145
+msgid "On phones only (below 768px)"
+msgstr ""
+
+#: inc/admin/header-settings.php:24
+msgid "Logo"
+msgstr ""
+
+#: inc/admin/header-settings.php:26
+msgid "Custom logo, site title and tagline."
+msgstr ""
+
+#: inc/admin/header-settings.php:29
+msgid "Navigation"
+msgstr ""
+
+#: inc/admin/header-settings.php:31
+msgid "The Primary Navigation menu."
+msgstr ""
+
+#: inc/admin/header-settings.php:34
+msgid "Secondary navigation"
+msgstr ""
+
+#: inc/admin/header-settings.php:36
+msgid "The Secondary Navigation menu, usually in the top bar."
+msgstr ""
+
+#: inc/admin/header-settings.php:39 inc/frontend/header.php:326
+#: inc/frontend/header.php:365
+msgid "Search"
+msgstr ""
+
+#: inc/admin/header-settings.php:41
+msgid "Search form or search icon."
+msgstr ""
+
+#: inc/admin/header-settings.php:44
+msgid "Social icons"
+msgstr ""
+
+#: inc/admin/header-settings.php:46
+msgid "Profiles from Social Media settings."
+msgstr ""
+
+#: inc/admin/header-settings.php:49
+msgid "Date"
+msgstr ""
+
+#: inc/admin/header-settings.php:51
+msgid "Today's date."
+msgstr ""
+
+#: inc/admin/header-settings.php:54 inc/admin/header-settings.php:529
+msgid "Custom HTML / text"
+msgstr ""
+
+#: inc/admin/header-settings.php:56
+msgid "Content set in Element settings below."
+msgstr ""
+
+#: inc/admin/header-settings.php:59 inc/admin/homepage-settings.php:143
+msgid "Advertisement"
+msgstr ""
+
+#: inc/admin/header-settings.php:61
+msgid "Header Banner widget area and the header advertisement placement."
+msgstr ""
+
+#: inc/admin/header-settings.php:64
+msgid "Spacer"
+msgstr ""
+
+#: inc/admin/header-settings.php:66
+msgid "Empty space of a set width."
+msgstr ""
+
+#: inc/admin/header-settings.php:86 inc/admin/header-settings.php:297
+msgid "Top bar"
+msgstr ""
+
+#: inc/admin/header-settings.php:87 inc/admin/header-settings.php:333
+msgid "Main header"
+msgstr ""
+
+#: inc/admin/header-settings.php:88
+msgid "Navigation bar"
+msgstr ""
+
+#: inc/admin/header-settings.php:99 inc/admin/settings-schema.php:339
+#: inc/admin/settings-schema.php:346
+msgid "Left"
+msgstr ""
+
+#: inc/admin/header-settings.php:100
+msgid "Center"
+msgstr ""
+
+#: inc/admin/header-settings.php:101 inc/admin/settings-schema.php:338
+#: inc/admin/settings-schema.php:345
+msgid "Right"
+msgstr ""
+
+#: inc/admin/header-settings.php:145
+msgid "Logo left, navigation below"
+msgstr ""
+
+#: inc/admin/header-settings.php:158 inc/admin/single-post-settings.php:183
+msgid "Centered header"
+msgstr ""
+
+#: inc/admin/header-settings.php:171
+msgid "Logo right"
+msgstr ""
+
+#: inc/admin/header-settings.php:184
+msgid "Navigation beside logo"
+msgstr ""
+
+#: inc/admin/header-settings.php:197
+msgid "Compact (single row)"
+msgstr ""
+
+#: inc/admin/header-settings.php:208
+msgid "Logo with banner"
+msgstr ""
+
+#: inc/admin/header-settings.php:283
+msgid "Visual header builder"
+msgstr ""
+
+#: inc/admin/header-settings.php:284
+msgid ""
+"Drag elements between zones, or start from a preset. Use the device icons on "
+"an element to hide it on desktop, tablet or mobile."
+msgstr ""
+
+#: inc/admin/header-settings.php:290
+msgid "Header layout"
+msgstr ""
+
+#: inc/admin/header-settings.php:298
+msgid ""
+"The thin row above the main header. Place the date, custom text, social "
+"links and secondary navigation in it with the builder."
+msgstr ""
+
+#: inc/admin/header-settings.php:304
+msgid "Enable top bar"
+msgstr ""
+
+#: inc/admin/header-settings.php:310
+msgid "Top bar background"
+msgstr ""
+
+#: inc/admin/header-settings.php:311 inc/admin/header-settings.php:401
+msgid "Leave empty to use the header background."
+msgstr ""
+
+#: inc/admin/header-settings.php:318
+msgid "Top bar text color"
+msgstr ""
+
+#: inc/admin/header-settings.php:325
+msgid "Date format"
+msgstr ""
+
+#: inc/admin/header-settings.php:326
+msgid ""
+"PHP date format for the Date element. Leave empty to use the format from "
+"Settings › General."
+msgstr ""
+
+#: inc/admin/header-settings.php:334
+msgid ""
+"Branding, colors and size of the main header and navigation bar. The logo "
+"itself is set in Appearance › Customize › Site Identity."
+msgstr ""
+
+#: inc/admin/header-settings.php:340
+msgid "Site title"
+msgstr ""
+
+#: inc/admin/header-settings.php:341
+msgid "Show the site title next to (or instead of) the logo."
+msgstr ""
+
+#: inc/admin/header-settings.php:347
+msgid "Tagline"
+msgstr ""
+
+#: inc/admin/header-settings.php:353
+msgid "Logo maximum height"
+msgstr ""
+
+#: inc/admin/header-settings.php:361
+msgid "Header background"
+msgstr ""
+
+#: inc/admin/header-settings.php:367
+msgid "Header text color"
+msgstr ""
+
+#: inc/admin/header-settings.php:368
+msgid "Leave empty to use the global text color."
+msgstr ""
+
+#: inc/admin/header-settings.php:374
+msgid "Header height"
+msgstr ""
+
+#: inc/admin/header-settings.php:383
+msgid "Custom spacing between elements"
+msgstr ""
+
+#: inc/admin/header-settings.php:391
+msgid "Search button style"
+msgstr ""
+
+#: inc/admin/header-settings.php:394
+msgid "Search field"
+msgstr ""
+
+#: inc/admin/header-settings.php:395
+msgid "Icon that opens a field"
+msgstr ""
+
+#: inc/admin/header-settings.php:400
+msgid "Navigation bar background"
+msgstr ""
+
+#: inc/admin/header-settings.php:407
+msgid "Navigation text color"
+msgstr ""
+
+#: inc/admin/header-settings.php:413
+msgid "Navigation bar bottom rule"
+msgstr ""
+
+#: inc/admin/header-settings.php:414
+msgid "A strong line under the navigation bar."
+msgstr ""
+
+#: inc/admin/header-settings.php:421 inc/admin/header-settings.php:428
+msgid "Sticky header"
+msgstr ""
+
+#: inc/admin/header-settings.php:422
+msgid ""
+"Keep the header or the navigation bar at the top of the screen while "
+"scrolling."
+msgstr ""
+
+#: inc/admin/header-settings.php:431
+msgid "Disabled"
+msgstr ""
+
+#: inc/admin/header-settings.php:432
+msgid "Whole header (sticky logo and navigation)"
+msgstr ""
+
+#: inc/admin/header-settings.php:433
+msgid "Navigation bar only (sticky navigation)"
+msgstr ""
+
+#: inc/admin/header-settings.php:439
+msgid "Scroll behavior"
+msgstr ""
+
+#: inc/admin/header-settings.php:442
+msgid "Always visible"
+msgstr ""
+
+#: inc/admin/header-settings.php:443
+msgid "Hide when scrolling down, show when scrolling up"
+msgstr ""
+
+#: inc/admin/header-settings.php:449
+msgid "Sticky logo"
+msgstr ""
+
+#: inc/admin/header-settings.php:450
+msgid "Optional smaller logo shown while the header is stuck."
+msgstr ""
+
+#: inc/admin/header-settings.php:456
+msgid "Sticky background color"
+msgstr ""
+
+#: inc/admin/header-settings.php:457
+msgid "Leave empty to keep the normal background."
+msgstr ""
+
+#: inc/admin/header-settings.php:464
+msgid "Shadow while stuck"
+msgstr ""
+
+#: inc/admin/header-settings.php:472
+msgid "Mobile header"
+msgstr ""
+
+#: inc/admin/header-settings.php:473
+msgid "Applies to screens narrower than 768px."
+msgstr ""
+
+#: inc/admin/header-settings.php:479
+msgid "Mobile header layout"
+msgstr ""
+
+#: inc/admin/header-settings.php:480
+msgid ""
+"\"Builder rows\" keeps your builder layout, using each element's mobile "
+"visibility."
+msgstr ""
+
+#: inc/admin/header-settings.php:483
+msgid "Logo left, menu right"
+msgstr ""
+
+#: inc/admin/header-settings.php:484
+msgid "Menu left, logo centered"
+msgstr ""
+
+#: inc/admin/header-settings.php:485
+msgid "Builder rows"
+msgstr ""
+
+#: inc/admin/header-settings.php:491
+msgid "Mobile logo"
+msgstr ""
+
+#: inc/admin/header-settings.php:492
+msgid "Optional logo used on phones instead of the main logo."
+msgstr ""
+
+#: inc/admin/header-settings.php:497
+msgid "Hamburger menu"
+msgstr ""
+
+#: inc/admin/header-settings.php:498
+msgid ""
+"Collapse navigation behind a menu button. When off, the menu scrolls "
+"horizontally."
+msgstr ""
+
+#: inc/admin/header-settings.php:503
+msgid "Search on mobile"
+msgstr ""
+
+#: inc/admin/header-settings.php:508
+msgid "Include secondary navigation in the mobile menu"
+msgstr ""
+
+#: inc/admin/header-settings.php:514
+msgid "Social icons in the mobile menu"
+msgstr ""
+
+#: inc/admin/header-settings.php:522
+msgid "Element settings"
+msgstr ""
+
+#: inc/admin/header-settings.php:523
+msgid "Options for builder elements that have their own content."
+msgstr ""
+
+#: inc/admin/header-settings.php:530
+msgid ""
+"Shown by the Custom HTML / text element. Basic HTML such as links and "
+"emphasis is allowed; scripts are removed."
+msgstr ""
+
+#: inc/admin/header-settings.php:535
+msgid "Spacer width"
+msgstr ""
+
+#: inc/admin/header-settings.php:580
+msgid "Header presets"
+msgstr ""
+
+#: inc/admin/header-settings.php:581
+msgid "Start from a preset:"
+msgstr ""
+
+#: inc/admin/header-settings.php:605 inc/admin/header-settings.php:606
+msgid "Available elements"
+msgstr ""
+
+#: inc/admin/header-settings.php:605
+msgid "Drag into a zone to add. Drag back here to remove."
+msgstr ""
+
+#: inc/admin/header-settings.php:624
+msgid ""
+"Keyboard: focus an element and use the move menu to place it in a row and "
+"zone."
+msgstr ""
+
+#: inc/admin/header-settings.php:637
+msgid "Desktop"
+msgstr ""
+
+#: inc/admin/header-settings.php:638
+msgid "Tablet"
+msgstr ""
+
+#: inc/admin/header-settings.php:639 inc/admin/homepage-settings.php:542
+#: inc/frontend/header.php:376 inc/frontend/header.php:389
+msgid "Mobile"
+msgstr ""
+
+#. translators: 1: device name, 2: element name.
+#: inc/admin/header-settings.php:652
+#, php-format
+msgid "Show on %1$s: %2$s"
+msgstr ""
+
+#. translators: %s: element name.
+#: inc/admin/header-settings.php:661
+#, php-format
+msgid "Move %s to"
+msgstr ""
+
+#: inc/admin/header-settings.php:665
+msgid "Move…"
+msgstr ""
+
+#: inc/admin/header-settings.php:671
+msgid "Remove from header"
+msgstr ""
+
+#: inc/admin/homepage-settings.php:26
+msgid "Breaking News"
+msgstr ""
+
+#: inc/admin/homepage-settings.php:27
+msgid "A bar of the newest headlines."
+msgstr ""
+
+#: inc/admin/homepage-settings.php:30
+#: template-parts/homepage/layout-ticker.php:14
+msgid "Breaking"
+msgstr ""
+
+#: inc/admin/homepage-settings.php:36
+msgid "Featured News"
+msgstr ""
+
+#: inc/admin/homepage-settings.php:37
+msgid ""
+"A lead-story layout. Without a category or tag, sticky posts come first."
+msgstr ""
+
+#: inc/admin/homepage-settings.php:40
+msgid "Top Stories"
+msgstr ""
+
+#: inc/admin/homepage-settings.php:46
+msgid "Hero Section"
+msgstr ""
+
+#: inc/admin/homepage-settings.php:47
+msgid "Large image-led mosaic of top stories."
+msgstr ""
+
+#: inc/admin/homepage-settings.php:57
+msgid "The newest posts."
+msgstr ""
+
+#: inc/admin/homepage-settings.php:66 inc/admin/homepage-settings.php:70
+msgid "Category News"
+msgstr ""
+
+#: inc/admin/homepage-settings.php:67
+msgid "Posts from one category, with a link to the category."
+msgstr ""
+
+#: inc/admin/homepage-settings.php:76
+msgid "Trending News"
+msgstr ""
+
+#: inc/admin/homepage-settings.php:77
+msgid ""
+"Most-discussed recent posts: ranked by comment count within the last few "
+"days."
+msgstr ""
+
+#: inc/admin/homepage-settings.php:81
+msgid "Trending"
+msgstr ""
+
+#: inc/admin/homepage-settings.php:88
+msgid "Popular Posts"
+msgstr ""
+
+#: inc/admin/homepage-settings.php:89
+msgid ""
+"All-time most-discussed posts, ranked by comment count. The theme does not "
+"track page views."
+msgstr ""
+
+#: inc/admin/homepage-settings.php:93
+msgid "Popular"
+msgstr ""
+
+#: inc/admin/homepage-settings.php:99 inc/admin/homepage-settings.php:104
+msgid "Most Commented"
+msgstr ""
+
+#: inc/admin/homepage-settings.php:100
+msgid "Posts with the most comments, showing the count."
+msgstr ""
+
+#: inc/admin/homepage-settings.php:110 inc/admin/homepage-settings.php:114
+msgid "Editor's Picks"
+msgstr ""
+
+#: inc/admin/homepage-settings.php:111
+msgid "Posts tagged with the tag below (editors-pick by default)."
+msgstr ""
+
+#: inc/admin/homepage-settings.php:121
+msgid "Video News"
+msgstr ""
+
+#: inc/admin/homepage-settings.php:122
+msgid "Posts using the Video post format."
+msgstr ""
+
+#: inc/admin/homepage-settings.php:125
+msgid "Video"
+msgstr ""
+
+#: inc/admin/homepage-settings.php:132
+msgid "Sponsored Articles"
+msgstr ""
+
+#: inc/admin/homepage-settings.php:133
+msgid ""
+"Posts tagged with the tag below (sponsored by default), labelled as "
+"sponsored."
+msgstr ""
+
+#: inc/admin/homepage-settings.php:136 inc/frontend/homepage.php:277
+msgid "Sponsored"
+msgstr ""
+
+#: inc/admin/homepage-settings.php:144
+msgid ""
+"An advertisement block: your HTML (for example a linked banner image) and "
+"the \"homepage section\" placement of the Advertisement Manager."
+msgstr ""
+
+#: inc/admin/homepage-settings.php:152
+msgid "Custom HTML Section"
+msgstr ""
+
+#: inc/admin/homepage-settings.php:153
+msgid "Your own HTML. Scripts are removed; use blocks or widgets for embeds."
+msgstr ""
+
+#: inc/admin/homepage-settings.php:180
+msgid "Lead story + side list"
+msgstr ""
+
+#: inc/admin/homepage-settings.php:181
+msgid "Mosaic (one large, four small)"
+msgstr ""
+
+#: inc/admin/homepage-settings.php:182
+msgid "Numbered compact list"
+msgstr ""
+
+#: inc/admin/homepage-settings.php:183
+msgid "Headline ticker"
+msgstr ""
+
+#: inc/admin/homepage-settings.php:194
+msgid "Newest first"
+msgstr ""
+
+#: inc/admin/homepage-settings.php:195
+msgid "Oldest first"
+msgstr ""
+
+#: inc/admin/homepage-settings.php:196
+msgid "Recently updated"
+msgstr ""
+
+#: inc/admin/homepage-settings.php:197
+msgid "Most comments"
+msgstr ""
+
+#: inc/admin/homepage-settings.php:198
+msgid "Title A–Z"
+msgstr ""
+
+#: inc/admin/homepage-settings.php:199
+msgid "Random"
+msgstr ""
+
+#: inc/admin/homepage-settings.php:351
+msgid "Homepage sections"
+msgstr ""
+
+#: inc/admin/homepage-settings.php:352
+msgid ""
+"Sections appear on the front page in this order. Drag the handle (or use the "
+"arrow buttons) to reorder, and expand a section to edit it."
+msgstr ""
+
+#: inc/admin/homepage-settings.php:358
+msgid "Sections"
+msgstr ""
+
+#: inc/admin/homepage-settings.php:365
+msgid "Homepage options"
+msgstr ""
+
+#: inc/admin/homepage-settings.php:371
+msgid "Use the homepage builder"
+msgstr ""
+
+#: inc/admin/homepage-settings.php:372
+msgid ""
+"When off, the front page shows what Settings › Reading selects: your latest "
+"posts or a static page."
+msgstr ""
+
+#: inc/admin/homepage-settings.php:378
+msgid "Do not repeat posts"
+msgstr ""
+
+#: inc/admin/homepage-settings.php:379
+msgid ""
+"Skip posts already shown in an earlier section. Headline tickers are not "
+"counted."
+msgstr ""
+
+#: inc/admin/homepage-settings.php:384
+msgid "Static front page content"
+msgstr ""
+
+#: inc/admin/homepage-settings.php:385
+msgid ""
+"When Settings › Reading uses a static page as the homepage, its own content "
+"can appear with the sections."
+msgstr ""
+
+#: inc/admin/homepage-settings.php:388
+msgid "Do not show"
+msgstr ""
+
+#: inc/admin/homepage-settings.php:389
+msgid "Before the sections"
+msgstr ""
+
+#: inc/admin/homepage-settings.php:390
+msgid "After the sections"
+msgstr ""
+
+#: inc/admin/homepage-settings.php:416
+msgid "Add a section:"
+msgstr ""
+
+#: inc/admin/homepage-settings.php:422
+msgid "Add section"
+msgstr ""
+
+#: inc/admin/homepage-settings.php:424
+msgid "Expand all"
+msgstr ""
+
+#: inc/admin/homepage-settings.php:425
+msgid "Collapse all"
+msgstr ""
+
+#: inc/admin/homepage-settings.php:434
+msgid "No sections yet. Add one above."
+msgstr ""
+
+#: inc/admin/homepage-settings.php:469
+msgid "Drag to reorder"
+msgstr ""
+
+#: inc/admin/homepage-settings.php:473
+msgid "Enable / disable"
+msgstr ""
+
+#: inc/admin/homepage-settings.php:476
+msgid "Enabled"
+msgstr ""
+
+#: inc/admin/homepage-settings.php:478
+msgid "Move up"
+msgstr ""
+
+#: inc/admin/homepage-settings.php:479
+msgid "Move down"
+msgstr ""
+
+#: inc/admin/homepage-settings.php:480
+msgid "Duplicate"
+msgstr ""
+
+#: inc/admin/homepage-settings.php:482
+msgid "Edit section"
+msgstr ""
+
+#: inc/admin/homepage-settings.php:491
+msgid "Section title"
+msgstr ""
+
+#: inc/admin/homepage-settings.php:492
+msgid "Section subtitle"
+msgstr ""
+
+#: inc/admin/homepage-settings.php:495 inc/admin/settings-schema.php:383
+#: inc/admin/single-post-settings.php:76 inc/admin/single-post-settings.php:129
+msgid "Category"
+msgstr ""
+
+#: inc/admin/homepage-settings.php:502
+msgid "All categories"
+msgstr ""
+
+#: inc/admin/homepage-settings.php:512
+msgid "Tag slug (optional)"
+msgstr ""
+
+#: inc/admin/homepage-settings.php:513
+msgid "Number of posts"
+msgstr ""
+
+#: inc/admin/homepage-settings.php:514
+msgid "Skip first posts"
+msgstr ""
+
+#: inc/admin/homepage-settings.php:515
+msgid "Look back (days)"
+msgstr ""
+
+#: inc/admin/homepage-settings.php:516
+msgid "Post ordering"
+msgstr ""
+
+#: inc/admin/homepage-settings.php:517
+msgid "Layout"
+msgstr ""
+
+#: inc/admin/homepage-settings.php:519
+msgid "Columns"
+msgstr ""
+
+#: inc/admin/homepage-settings.php:522 inc/admin/social-settings.php:60
+msgid "Display"
+msgstr ""
+
+#: inc/admin/homepage-settings.php:524 inc/admin/settings-schema.php:382
+msgid "Featured image"
+msgstr ""
+
+#: inc/admin/homepage-settings.php:525 inc/admin/settings-schema.php:388
+msgid "Excerpt"
+msgstr ""
+
+#: inc/admin/homepage-settings.php:526
+msgid "Date & author"
+msgstr ""
+
+#: inc/admin/homepage-settings.php:527
+msgid "Read more / view all link"
+msgstr ""
+
+#: inc/admin/homepage-settings.php:531
+msgid "HTML content"
+msgstr ""
+
+#: inc/admin/homepage-settings.php:535
+msgid "Background color"
+msgstr ""
+
+#: inc/admin/homepage-settings.php:539
+msgid "Visibility"
+msgstr ""
+
+#: inc/admin/homepage-settings.php:541
+msgid "Desktop & tablet"
+msgstr ""
+
+#: inc/admin/import-export.php:151
+msgid ""
+"Download every IndustryPress setting as a JSON file, for a backup or to copy "
+"the design to another site. Posts, menus, widgets and images are not "
+"included."
+msgstr ""
+
+#: inc/admin/import-export.php:157
+msgid "Export JSON"
+msgstr ""
+
+#: inc/admin/import-export.php:164
+msgid ""
+"Replace the current settings with an IndustryPress export. Settings missing "
+"from the file are reset to their defaults. Export first if you may want to "
+"go back."
+msgstr ""
+
+#: inc/admin/import-export.php:171
+msgid "JSON file"
+msgstr ""
+
+#: inc/admin/import-export.php:175
+msgid "Or paste JSON"
+msgstr ""
+
+#: inc/admin/import-export.php:178
+msgid "Replace the current IndustryPress settings with this import?"
+msgstr ""
+
+#: inc/admin/layout-settings.php:23
+msgid "Article cards"
+msgstr ""
+
+#: inc/admin/layout-settings.php:24
+msgid "The default look of posts in lists and grids."
+msgstr ""
+
+#: inc/admin/layout-settings.php:30
+msgid "Default card style"
+msgstr ""
+
+#: inc/admin/layout-settings.php:37
+msgid "Card image ratio"
+msgstr ""
+
+#: inc/admin/layout-settings.php:38
+msgid ""
+"Images are cropped visually to this shape; the file itself is not changed."
+msgstr ""
+
+#: inc/admin/layout-settings.php:44
+msgid "Category label style"
+msgstr ""
+
+#: inc/admin/layout-settings.php:47
+msgid "Colored text"
+msgstr ""
+
+#: inc/admin/layout-settings.php:48
+msgid "Filled badge"
+msgstr ""
+
+#: inc/admin/layout-settings.php:53
+msgid "Read more link text"
+msgstr ""
+
+#: inc/admin/layout-settings.php:54
+msgid "Read more"
+msgstr ""
+
+#: inc/admin/layout-settings.php:60
+msgid "Grid columns"
+msgstr ""
+
+#: inc/admin/layout-settings.php:61
+msgid "Columns used by grid layouts on each screen size."
+msgstr ""
+
+#: inc/admin/layout-settings.php:67
+msgid "Desktop columns"
+msgstr ""
+
+#: inc/admin/layout-settings.php:74
+msgid "Tablet columns"
+msgstr ""
+
+#: inc/admin/layout-settings.php:80
+msgid "Mobile columns"
+msgstr ""
+
+#: inc/admin/layout-settings.php:91
+msgid "Display controls"
+msgstr ""
+
+#: inc/admin/layout-settings.php:92
+msgid ""
+"Post information shown on cards on the homepage and in related posts. Blog "
+"and archive pages have their own controls."
+msgstr ""
+
+#: inc/admin/layout-settings.php:98
+msgid "Show on cards"
+msgstr ""
+
+#: inc/admin/performance-settings.php:24
+msgid "Presentation"
+msgstr ""
+
+#: inc/admin/performance-settings.php:25
+msgid "Optional visual effects."
+msgstr ""
+
+#: inc/admin/performance-settings.php:31
+msgid "Optional theme animations"
+msgstr ""
+
+#: inc/admin/performance-settings.php:32
+msgid ""
+"Image zoom on hover, smooth scrolling and header transitions. Visitors who "
+"ask their device to reduce motion never see them."
+msgstr ""
+
+#: inc/admin/performance-settings.php:39
+msgid "Images"
+msgstr ""
+
+#: inc/admin/performance-settings.php:40
+msgid ""
+"WordPress already adds lazy loading and responsive image sets. These options "
+"help WordPress choose better for the theme's layouts."
+msgstr ""
+
+#: inc/admin/performance-settings.php:46
+msgid "Lazy-loading compatibility"
+msgstr ""
+
+#: inc/admin/performance-settings.php:47
+msgid ""
+"Load the first image of the homepage, archives and articles immediately with "
+"high priority instead of lazily, which improves Largest Contentful Paint. "
+"Later images stay lazy."
+msgstr ""
+
+#: inc/admin/performance-settings.php:52
+msgid "Responsive image support"
+msgstr ""
+
+#: inc/admin/performance-settings.php:53
+msgid ""
+"Give card images a \"sizes\" attribute that matches their real grid width, "
+"so browsers download smaller files."
+msgstr ""
+
+#: inc/admin/performance-settings.php:60
+msgid "Queries"
+msgstr ""
+
+#: inc/admin/performance-settings.php:61
+msgid "Optional features that run extra database queries."
+msgstr ""
+
+#: inc/admin/performance-settings.php:67
+msgid "Skip expensive homepage sections"
+msgstr ""
+
+#: inc/admin/performance-settings.php:68
+msgid ""
+"Do not render Trending, Popular and Most Commented sections. They sort every "
+"post by comment count, which is slow on very large sites."
+msgstr ""
+
+#: inc/admin/performance-settings.php:73
+msgid "Related post query"
+msgstr ""
+
+#: inc/admin/performance-settings.php:74
+msgid ""
+"Related posts add one query per article. Turn them off in Single Post "
+"Settings › After the article."
+msgstr ""
+
+#: inc/admin/performance-settings.php:75
+msgid "Open Single Post Settings"
+msgstr ""
+
+#: inc/admin/performance-settings.php:81
+msgid "Asset loading"
+msgstr ""
+
+#: inc/admin/performance-settings.php:82
+msgid ""
+"Theme scripts for the sticky header and \"load more\" pagination are only "
+"loaded when those features are switched on."
+msgstr ""
+
+#: inc/admin/performance-settings.php:88
+msgid "Defer theme scripts"
+msgstr ""
+
+#: inc/admin/performance-settings.php:89
+msgid ""
+"Load the theme's own scripts with the \"defer\" strategy so they never block "
+"rendering."
+msgstr ""
+
+#: inc/admin/performance-settings.php:94
+msgid "Load block styles only when used"
+msgstr ""
+
+#: inc/admin/performance-settings.php:95
+msgid ""
+"Ask WordPress to load each block's stylesheet only on pages containing that "
+"block, instead of the combined stylesheet."
+msgstr ""
+
+#: inc/admin/settings-api.php:155
+msgid "The section was reset to its default values."
+msgstr ""
+
+#: inc/admin/settings-api.php:156
+msgid "Nothing was reset: the section was not recognised."
+msgstr ""
+
+#: inc/admin/settings-api.php:157
+msgid "All IndustryPress settings were reset to their defaults."
+msgstr ""
+
+#: inc/admin/settings-api.php:158
+msgid "Tick the confirmation box to reset all settings."
+msgstr ""
+
+#: inc/admin/settings-api.php:159
+msgid "Color preset applied."
+msgstr ""
+
+#: inc/admin/settings-api.php:160
+msgid "That color preset does not exist."
+msgstr ""
+
+#: inc/admin/settings-api.php:161
+msgid ""
+"Settings imported. Unknown keys were ignored and every value was validated."
+msgstr ""
+
+#: inc/admin/settings-api.php:162
+msgid "Choose a JSON file or paste JSON to import."
+msgstr ""
+
+#: inc/admin/settings-api.php:163
+msgid "The import is too large. IndustryPress settings files are under 1 MB."
+msgstr ""
+
+#: inc/admin/settings-api.php:164
+msgid "Only .json files exported from IndustryPress can be imported."
+msgstr ""
+
+#: inc/admin/settings-api.php:165
+msgid "The file could not be uploaded. Try again or paste the JSON instead."
+msgstr ""
+
+#: inc/admin/settings-api.php:166
+msgid "The import is not valid JSON."
+msgstr ""
+
+#: inc/admin/settings-api.php:167
+msgid "The JSON is not an IndustryPress settings export."
+msgstr ""
+
+#: inc/admin/settings-api.php:168
+msgid ""
+"The import contains no recognised IndustryPress settings. Nothing was "
+"changed."
+msgstr ""
+
+#: inc/admin/settings-schema.php:54
+msgid "Dashboard"
+msgstr ""
+
+#: inc/admin/settings-schema.php:59
+msgid "General Settings"
+msgstr ""
+
+#: inc/admin/settings-schema.php:61
+msgid "Global layout, width, spacing and site-wide behavior."
+msgstr ""
+
+#: inc/admin/settings-schema.php:66
+msgid ""
+"Arrange header elements, then configure the top bar, main header, sticky and "
+"mobile header."
+msgstr ""
+
+#: inc/admin/settings-schema.php:69
+msgid "Footer Builder"
+msgstr ""
+
+#: inc/admin/settings-schema.php:71
+msgid "Footer columns, widget areas, navigation, copyright and colors."
+msgstr ""
+
+#: inc/admin/settings-schema.php:76
+msgid "Build the front page from reorderable news sections."
+msgstr ""
+
+#: inc/admin/settings-schema.php:79
+msgid "Layout Settings"
+msgstr ""
+
+#: inc/admin/settings-schema.php:81
+msgid ""
+"Default article card style, grid columns and post information shown on cards."
+msgstr ""
+
+#: inc/admin/settings-schema.php:84
+msgid "Typography"
+msgstr ""
+
+#: inc/admin/settings-schema.php:86
+msgid ""
+"Font families, sizes and spacing for each text role, with tablet and mobile "
+"sizes."
+msgstr ""
+
+#: inc/admin/settings-schema.php:89
+msgid "Colors & Styling"
+msgstr ""
+
+#: inc/admin/settings-schema.php:91
+msgid "Color scheme, design tokens, buttons and links."
+msgstr ""
+
+#: inc/admin/settings-schema.php:94
+msgid "Blog Settings"
+msgstr ""
+
+#: inc/admin/settings-schema.php:96
+msgid ""
+"The posts page: listing layout, sidebar, pagination and post information."
+msgstr ""
+
+#: inc/admin/settings-schema.php:99
+msgid "Single Post Settings"
+msgstr ""
+
+#: inc/admin/settings-schema.php:101
+msgid "Article layout and the elements shown around article content."
+msgstr ""
+
+#: inc/admin/settings-schema.php:104
+msgid "Archive Settings"
+msgstr ""
+
+#: inc/admin/settings-schema.php:106
+msgid "Category, tag, author, date and search result pages."
+msgstr ""
+
+#: inc/admin/settings-schema.php:111
+msgid "Advertisement placements across the site."
+msgstr ""
+
+#: inc/admin/settings-schema.php:115
+msgid "Social Media"
+msgstr ""
+
+#: inc/admin/settings-schema.php:117
+msgid "Social profile links and where they appear."
+msgstr ""
+
+#: inc/admin/settings-schema.php:120
+msgid "Performance"
+msgstr ""
+
+#: inc/admin/settings-schema.php:122
+msgid "Optional features you can turn off to reduce work per page view."
+msgstr ""
+
+#: inc/admin/settings-schema.php:125
+msgid "Import / Export"
+msgstr ""
+
+#: inc/admin/settings-schema.php:130
+msgid "Tools"
+msgstr ""
+
+#: inc/admin/settings-schema.php:135
+msgid "Documentation"
+msgstr ""
+
+#: inc/admin/settings-schema.php:282 single.php:41
+msgid "Page"
+msgstr ""
+
+#: inc/admin/settings-schema.php:340 inc/admin/settings-schema.php:347
+msgid "No sidebar"
+msgstr ""
+
+#: inc/admin/settings-schema.php:344
+msgid "Use general setting"
+msgstr ""
+
+#: inc/admin/settings-schema.php:351
+msgid "Standard card"
+msgstr ""
+
+#: inc/admin/settings-schema.php:352
+msgid "Horizontal card"
+msgstr ""
+
+#: inc/admin/settings-schema.php:353
+msgid "Vertical card"
+msgstr ""
+
+#: inc/admin/settings-schema.php:354
+msgid "Overlay card"
+msgstr ""
+
+#: inc/admin/settings-schema.php:355
+msgid "Featured card"
+msgstr ""
+
+#: inc/admin/settings-schema.php:356
+msgid "Compact list"
+msgstr ""
+
+#: inc/admin/settings-schema.php:357
+msgid "Grid card"
+msgstr ""
+
+#: inc/admin/settings-schema.php:368
+msgid "Numbered"
+msgstr ""
+
+#: inc/admin/settings-schema.php:369
+msgid "Older / newer links"
+msgstr ""
+
+#: inc/admin/settings-schema.php:370
+msgid "Load more button"
+msgstr ""
+
+#: inc/admin/settings-schema.php:378
+msgid "Original"
+msgstr ""
+
+#: inc/admin/settings-schema.php:384
+msgid "Author"
+msgstr ""
+
+#: inc/admin/settings-schema.php:385 inc/admin/single-post-settings.php:79
+msgid "Published date"
+msgstr ""
+
+#: inc/admin/settings-schema.php:386
+msgid "Modified date"
+msgstr ""
+
+#: inc/admin/settings-schema.php:387 inc/admin/single-post-settings.php:82
+msgid "Comment count"
+msgstr ""
+
+#: inc/admin/settings-schema.php:389
+msgid "Read more link"
+msgstr ""
+
+#. translators: %s: setting label.
+#: inc/admin/settings-validation.php:256
+#, php-format
+msgid "\"%s\" had an invalid value and was not changed."
+msgstr ""
+
+#: inc/admin/single-post-settings.php:24 inc/admin/single-post-settings.php:31
+#: inc/admin/single-post-settings.php:257
+msgid "Article layout"
+msgstr ""
+
+#: inc/admin/single-post-settings.php:25
+msgid ""
+"Global defaults. Individual posts can override the layout and sidebar from "
+"the \"IndustryPress layout\" box in the editor."
+msgstr ""
+
+#: inc/admin/single-post-settings.php:38
+msgid "Content width"
+msgstr ""
+
+#: inc/admin/single-post-settings.php:39
+msgid "Contained limits text lines to the main content width for readability."
+msgstr ""
+
+#: inc/admin/single-post-settings.php:42
+msgid "Contained"
+msgstr ""
+
+#: inc/admin/single-post-settings.php:43
+msgid "Full width of the column"
+msgstr ""
+
+#: inc/admin/single-post-settings.php:54
+msgid "Featured image position"
+msgstr ""
+
+#: inc/admin/single-post-settings.php:55
+msgid "Not used by the Hero layout, which places the image behind the title."
+msgstr ""
+
+#: inc/admin/single-post-settings.php:58
+msgid "Above the title"
+msgstr ""
+
+#: inc/admin/single-post-settings.php:59
+msgid "Below the title"
+msgstr ""
+
+#: inc/admin/single-post-settings.php:60
+msgid "Hidden"
+msgstr ""
+
+#: inc/admin/single-post-settings.php:67
+msgid "Article information"
+msgstr ""
+
+#: inc/admin/single-post-settings.php:73
+msgid "Show in the article header"
+msgstr ""
+
+#: inc/admin/single-post-settings.php:77
+msgid "Author information"
+msgstr ""
+
+#: inc/admin/single-post-settings.php:78
+msgid "Author avatar"
+msgstr ""
+
+#: inc/admin/single-post-settings.php:80
+msgid "Modified date (when updated)"
+msgstr ""
+
+#: inc/admin/single-post-settings.php:81
+msgid "Reading time"
+msgstr ""
+
+#: inc/admin/single-post-settings.php:87
+msgid "Reading speed"
+msgstr ""
+
+#: inc/admin/single-post-settings.php:88
+msgid "Used to estimate reading time."
+msgstr ""
+
+#: inc/admin/single-post-settings.php:92
+msgid "words per minute"
+msgstr ""
+
+#: inc/admin/single-post-settings.php:98
+msgid "After the article"
+msgstr ""
+
+#: inc/admin/single-post-settings.php:104
+#: inc/admin/single-post-settings.php:130
+msgid "Tags"
+msgstr ""
+
+#: inc/admin/single-post-settings.php:109
+msgid "Author biography"
+msgstr ""
+
+#: inc/admin/single-post-settings.php:110
+msgid "Shown when the author has filled in Biographical Info in their profile."
+msgstr ""
+
+#: inc/admin/single-post-settings.php:115
+msgid "Previous / next articles"
+msgstr ""
+
+#: inc/admin/single-post-settings.php:120
+msgid "Related posts"
+msgstr ""
+
+#: inc/admin/single-post-settings.php:121
+msgid "Runs one extra database query per article."
+msgstr ""
+
+#: inc/admin/single-post-settings.php:126
+msgid "Related posts match by"
+msgstr ""
+
+#: inc/admin/single-post-settings.php:136
+msgid "Number of related posts"
+msgstr ""
+
+#: inc/admin/single-post-settings.php:145
+msgid ""
+"Show the comments area when comments are open or exist. Discussion settings "
+"still control whether comments are accepted."
+msgstr ""
+
+#: inc/admin/single-post-settings.php:152
+msgid "Compatibility"
+msgstr ""
+
+#: inc/admin/single-post-settings.php:158
+msgid "Table of contents compatibility"
+msgstr ""
+
+#: inc/admin/single-post-settings.php:159
+msgid ""
+"Give article headings (H2–H4) an anchor ID when they have none, so table-of-"
+"contents blocks and plugins can link to them. Headings also leave room for "
+"the sticky header when jumped to."
+msgstr ""
+
+#: inc/admin/single-post-settings.php:164 inc/admin/social-settings.php:116
+msgid "Social sharing"
+msgstr ""
+
+#: inc/admin/single-post-settings.php:165
+msgid ""
+"Share buttons are provided by the optional IndustryPress Toolkit plugin, "
+"because the WordPress.org theme guidelines treat them as plugin "
+"functionality. When the plugin is active its sharing options appear under "
+"Social Media."
+msgstr ""
+
+#: inc/admin/single-post-settings.php:182
+msgid "Standard"
+msgstr ""
+
+#: inc/admin/single-post-settings.php:184
+msgid "Hero image"
+msgstr ""
+
+#: inc/admin/single-post-settings.php:237
+msgid "IndustryPress layout"
+msgstr ""
+
+#: inc/admin/single-post-settings.php:259
+#: inc/admin/single-post-settings.php:269
+msgid "Use theme setting"
+msgstr ""
+
+#. translators: %s: example profile URL.
+#: inc/admin/social-settings.php:46
+#, php-format
+msgid "Example: %s"
+msgstr ""
+
+#: inc/admin/social-settings.php:52
+msgid "Profile URLs"
+msgstr ""
+
+#: inc/admin/social-settings.php:53
+msgid ""
+"Only networks with a URL are shown. Leave a field empty to hide that network."
+msgstr ""
+
+#: inc/admin/social-settings.php:66
+msgid "Header visibility"
+msgstr ""
+
+#: inc/admin/social-settings.php:67
+msgid ""
+"Show social icons wherever the Social icons element is placed in the Header "
+"Builder."
+msgstr ""
+
+#: inc/admin/social-settings.php:72
+msgid "Footer visibility"
+msgstr ""
+
+#: inc/admin/social-settings.php:73
+msgid "Show social icons in the footer copyright bar."
+msgstr ""
+
+#: inc/admin/social-settings.php:78
+msgid "Icon selection"
+msgstr ""
+
+#: inc/admin/social-settings.php:81
+msgid "Icons only"
+msgstr ""
+
+#: inc/admin/social-settings.php:82
+msgid "Icons and names"
+msgstr ""
+
+#: inc/admin/social-settings.php:83
+msgid "Names only"
+msgstr ""
+
+#: inc/admin/social-settings.php:88
+msgid "Icon shape"
+msgstr ""
+
+#: inc/admin/social-settings.php:91
+msgid "Plain"
+msgstr ""
+
+#: inc/admin/social-settings.php:92
+msgid "Circle"
+msgstr ""
+
+#: inc/admin/social-settings.php:93
+msgid "Rounded square"
+msgstr ""
+
+#: inc/admin/social-settings.php:98
+msgid "Icon colors"
+msgstr ""
+
+#: inc/admin/social-settings.php:101
+msgid "Match surrounding text"
+msgstr ""
+
+#: inc/admin/social-settings.php:102
+msgid "Network brand colors"
+msgstr ""
+
+#: inc/admin/social-settings.php:107
+msgid "Open in a new tab"
+msgstr ""
+
+#: inc/admin/social-settings.php:108
+msgid ""
+"Links always use rel=\"noopener noreferrer me\". A screen reader note says "
+"when a link opens a new tab."
+msgstr ""
+
+#: inc/admin/social-settings.php:122
+msgid "Share buttons"
+msgstr ""
+
+#: inc/admin/social-settings.php:123
+msgid ""
+"Share buttons on articles are provided by the optional IndustryPress Toolkit "
+"plugin, because the WordPress.org theme guidelines classify share buttons as "
+"plugin functionality. Activate it under Plugins to configure sharing here."
+msgstr ""
+
+#: inc/admin/typography-settings.php:24
+msgid "System UI (sans-serif)"
+msgstr ""
+
+#: inc/admin/typography-settings.php:25
+msgid "Helvetica / Arial"
+msgstr ""
+
+#: inc/admin/typography-settings.php:26
+msgid "Verdana"
+msgstr ""
+
+#: inc/admin/typography-settings.php:27
+msgid "Trebuchet"
+msgstr ""
+
+#: inc/admin/typography-settings.php:28
+msgid "Tahoma"
+msgstr ""
+
+#: inc/admin/typography-settings.php:29
+msgid "Georgia (serif)"
+msgstr ""
+
+#: inc/admin/typography-settings.php:30
+msgid "Times"
+msgstr ""
+
+#: inc/admin/typography-settings.php:31
+msgid "Palatino"
+msgstr ""
+
+#: inc/admin/typography-settings.php:32
+msgid "Garamond"
+msgstr ""
+
+#: inc/admin/typography-settings.php:33
+msgid "Monospace"
+msgstr ""
+
+#: inc/admin/typography-settings.php:68
+msgid "Inherit from body"
+msgstr ""
+
+#. translators: %s: font name.
+#: inc/admin/typography-settings.php:74
+#, php-format
+msgid "%s (Font Library)"
+msgstr ""
+
+#: inc/admin/typography-settings.php:107
+msgid "Light (300)"
+msgstr ""
+
+#: inc/admin/typography-settings.php:108
+msgid "Regular (400)"
+msgstr ""
+
+#: inc/admin/typography-settings.php:109
+msgid "Medium (500)"
+msgstr ""
+
+#: inc/admin/typography-settings.php:110
+msgid "Semibold (600)"
+msgstr ""
+
+#: inc/admin/typography-settings.php:111
+msgid "Bold (700)"
+msgstr ""
+
+#: inc/admin/typography-settings.php:112
+msgid "Extra bold (800)"
+msgstr ""
+
+#: inc/admin/typography-settings.php:113
+msgid "Black (900)"
+msgstr ""
+
+#: inc/admin/typography-settings.php:125
+msgid "UPPERCASE"
+msgstr ""
+
+#: inc/admin/typography-settings.php:126
+msgid "lowercase"
+msgstr ""
+
+#: inc/admin/typography-settings.php:127
+msgid "Capitalize"
+msgstr ""
+
+#: inc/admin/typography-settings.php:146
+msgid "Body font"
+msgstr ""
+
+#: inc/admin/typography-settings.php:147
+msgid "Base text across the site."
+msgstr ""
+
+#: inc/admin/typography-settings.php:160
+msgid "Heading font"
+msgstr ""
+
+#: inc/admin/typography-settings.php:161
+msgid ""
+"All headings, card titles and the site title. Size sets H2 in content; other "
+"levels scale from it."
+msgstr ""
+
+#: inc/admin/typography-settings.php:176
+msgid "Navigation font"
+msgstr ""
+
+#: inc/admin/typography-settings.php:177
+msgid "Header menus."
+msgstr ""
+
+#: inc/admin/typography-settings.php:190
+msgid "Article title font"
+msgstr ""
+
+#: inc/admin/typography-settings.php:191
+msgid "The title on single posts and pages."
+msgstr ""
+
+#: inc/admin/typography-settings.php:207
+msgid "Article body font"
+msgstr ""
+
+#: inc/admin/typography-settings.php:208
+msgid "Text inside posts and pages."
+msgstr ""
+
+#: inc/admin/typography-settings.php:222
+msgid "Category title font"
+msgstr ""
+
+#: inc/admin/typography-settings.php:223
+msgid "Archive page titles and homepage section headings."
+msgstr ""
+
+#: inc/admin/typography-settings.php:236
+msgid "Footer font"
+msgstr ""
+
+#: inc/admin/typography-settings.php:237
+msgid "Footer widgets and copyright bar."
+msgstr ""
+
+#: inc/admin/typography-settings.php:270
+msgid "Text roles"
+msgstr ""
+
+#: inc/admin/typography-settings.php:271
+msgid ""
+"Sizes are in pixels. Leave tablet and mobile sizes empty to keep the desktop "
+"size. To add web fonts, install them locally with the Font Library in "
+"Appearance › Editor › Typography; they then appear in these lists."
+msgstr ""
+
+#: inc/customizer.php:28
+msgid ""
+"Live preview of the main IndustryPress options. Every option is available in "
+"Appearance › IndustryPress."
+msgstr ""
+
+#: inc/frontend/dynamic-css.php:259 inc/frontend/header.php:299
+msgid "Primary"
+msgstr ""
+
+#: inc/frontend/dynamic-css.php:264
+msgid "Ink"
+msgstr ""
+
+#: inc/frontend/dynamic-css.php:269
+msgid "Paper"
+msgstr ""
+
+#: inc/frontend/dynamic-css.php:274
+msgid "Muted"
+msgstr ""
+
+#: inc/frontend/dynamic-css.php:279
+msgid "Accent"
+msgstr ""
+
+#: inc/frontend/header.php:202
+msgid "Secondary"
+msgstr ""
+
+#: inc/frontend/header.php:303 inc/frontend/header.php:348
+msgid "Menu"
+msgstr ""
+
+#: inc/frontend/homepage.php:347
+msgid "View all"
+msgstr ""
+
+#. translators: Hidden context for the read more link.
+#: inc/frontend/post-layouts.php:207
+#, php-format
+msgid "about %s"
+msgstr ""
+
+#: inc/frontend/post-layouts.php:233 inc/template-tags.php:60
+msgid "By"
+msgstr ""
+
+#: inc/frontend/post-layouts.php:239 inc/template-tags.php:46
+msgid "Updated"
+msgstr ""
+
+#. translators: %s: number of comments.
+#: inc/frontend/post-layouts.php:245
+#, php-format
+msgid "%s comment"
+msgid_plural "%s comments"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: minutes.
+#: inc/frontend/post-layouts.php:251
+#, php-format
+msgid "%s min read"
+msgid_plural "%s min read"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/frontend/post-layouts.php:381 inc/frontend/post-layouts.php:395
+#: inc/frontend/post-layouts.php:406
+msgid "Posts navigation"
+msgstr ""
+
+#: inc/frontend/post-layouts.php:383
+msgid "Loading…"
+msgstr ""
+
+#: inc/frontend/post-layouts.php:384
+msgid "Load more"
+msgstr ""
+
+#: inc/frontend/post-layouts.php:393
+msgid "Older posts"
+msgstr ""
+
+#: inc/frontend/post-layouts.php:394
+msgid "Newer posts"
+msgstr ""
+
+#: inc/frontend/post-layouts.php:404
+msgid "Previous"
+msgstr ""
+
+#: inc/frontend/post-layouts.php:405
+msgid "Next"
+msgstr ""
+
+#: inc/frontend/social.php:62
+msgid "Social media"
+msgstr ""
+
+#: inc/setup.php:37
+msgid "Primary Navigation"
+msgstr ""
+
+#: inc/setup.php:38
+msgid "Secondary Navigation"
+msgstr ""
+
+#: inc/setup.php:39
+msgid "Footer Navigation"
+msgstr ""
+
+#: inc/widgets.php:27
+msgid "Main Sidebar"
+msgstr ""
+
+#: inc/widgets.php:29
+msgid ""
+"Appears beside posts, pages and archives when a sidebar position is selected "
+"in IndustryPress settings."
+msgstr ""
+
+#. translators: %d: footer column number.
+#: inc/widgets.php:40
+#, php-format
+msgid "Footer Column %d"
+msgstr ""
+
+#: inc/widgets.php:42
+msgid ""
+"Used when the footer layout in IndustryPress › Footer Builder has this many "
+"columns."
+msgstr ""
+
+#: inc/widgets.php:50
+msgid "Header Banner"
+msgstr ""
+
+#: inc/widgets.php:52
+msgid ""
+"Shown by the Advertisement element of the Header Builder. Add an Image or "
+"Custom HTML widget for a banner."
+msgstr ""
+
+#: searchform.php:10
+msgctxt "label"
+msgid "Search for:"
+msgstr ""
+
+#: searchform.php:11
+msgctxt "placeholder"
+msgid "Search"
+msgstr ""
+
+#: searchform.php:13
+msgctxt "submit button"
+msgid "Search"
+msgstr ""
+
+#: template-parts/content/content-none.php:9
+msgid "Nothing found"
+msgstr ""
+
+#: template-parts/content/content-none.php:12
+msgid "No results matched your search. Try a different term."
+msgstr ""
+
+#: template-parts/content/content-none.php:15
+msgid "There is currently no content to display."
+msgstr ""
+
+#. translators: %s: search query.
+#: template-parts/layout/archive-header.php:38
+#, php-format
+msgid "Search results for: %s"
+msgstr ""
+
+#: template-parts/layout/listing.php:14
+msgid "Posts"
+msgstr ""
+
+#: template-parts/single/footer.php:14
+msgid "Tags:"
+msgstr ""
+
+#: template-parts/single/footer.php:22
+msgid "About the author"
+msgstr ""
+
+#: template-parts/single/footer.php:36
+msgid "Previous article"
+msgstr ""
+
+#: template-parts/single/footer.php:37
+msgid "Next article"
+msgstr ""
+
+#: template-parts/single/footer.php:38
+msgid "Post navigation"
+msgstr ""
+
+#: template-parts/single/footer.php:49
+msgid "Related Stories"
 msgstr ""

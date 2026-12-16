@@ -15,6 +15,7 @@ if ( post_password_required() ) {
 			<?php
 			$industrypress_comments_number = get_comments_number();
 			printf(
+				/* translators: %1$s: number of comments. */
 				esc_html( _nx( '%1$s Comment', '%1$s Comments', $industrypress_comments_number, 'comments title', 'industrypress' ) ),
 				esc_html( number_format_i18n( $industrypress_comments_number ) )
 			);

@@ -9,13 +9,28 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'INDUSTRYPRESS_VERSION', '1.0.0' );
+define( 'INDUSTRYPRESS_VERSION', '1.1.0' );
 
-require_once get_template_directory() . '/inc/setup.php';
-require_once get_template_directory() . '/inc/enqueue.php';
-require_once get_template_directory() . '/inc/template-tags.php';
-require_once get_template_directory() . '/inc/template-functions.php';
-require_once get_template_directory() . '/inc/customizer.php';
-require_once get_template_directory() . '/inc/widgets.php';
-require_once get_template_directory() . '/inc/accessibility.php';
-require_once get_template_directory() . '/inc/admin.php';
+$industrypress_inc = get_template_directory() . '/inc/';
+
+require_once $industrypress_inc . 'setup.php';
+require_once $industrypress_inc . 'widgets.php';
+require_once $industrypress_inc . 'accessibility.php';
+require_once $industrypress_inc . 'template-tags.php';
+
+// Theme options: schema, Settings API, dashboard (Appearance › IndustryPress).
+require_once $industrypress_inc . 'admin/admin-init.php';
+require_once $industrypress_inc . 'customizer.php';
+
+// Front end rendering driven by the theme options.
+require_once $industrypress_inc . 'frontend/dynamic-css.php';
+require_once $industrypress_inc . 'frontend/layout.php';
+require_once $industrypress_inc . 'frontend/social.php';
+require_once $industrypress_inc . 'frontend/header.php';
+require_once $industrypress_inc . 'frontend/footer.php';
+require_once $industrypress_inc . 'frontend/post-layouts.php';
+require_once $industrypress_inc . 'frontend/homepage.php';
+require_once $industrypress_inc . 'frontend/single.php';
+require_once $industrypress_inc . 'enqueue.php';
+
+unset( $industrypress_inc );
