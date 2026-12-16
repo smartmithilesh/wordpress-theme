@@ -9,6 +9,9 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
+/**
+ * First category of the current post as a link.
+ */
 function industrypress_the_category() {
 	$categories = get_the_category();
 	if ( empty( $categories ) ) {
@@ -21,6 +24,12 @@ function industrypress_the_category() {
 	);
 }
 
+/**
+ * Published (and optionally updated) date. Kept for child themes; theme
+ * templates use industrypress_post_meta().
+ *
+ * @param bool $with_modified Also show the modified date.
+ */
 function industrypress_posted_on( $with_modified = false ) {
 	$time_string = '<time class="entry-date published" datetime="%1$s">%2$s</time>';
 	$time_string = sprintf(
@@ -41,6 +50,10 @@ function industrypress_posted_on( $with_modified = false ) {
 	}
 }
 
+/**
+ * Author byline. Kept for child themes; theme templates use
+ * industrypress_post_meta().
+ */
 function industrypress_posted_by() {
 	printf(
 		'<span class="byline">%1$s <a href="%2$s">%3$s</a></span>',
@@ -48,13 +61,4 @@ function industrypress_posted_by() {
 		esc_url( get_author_posts_url( get_the_author_meta( 'ID' ) ) ),
 		esc_html( get_the_author() )
 	);
-}
-
-function industrypress_pagination() {
-	the_posts_pagination( array(
-		'mid_size'           => 2,
-		'prev_text'          => __( 'Previous', 'industrypress' ),
-		'next_text'          => __( 'Next', 'industrypress' ),
-		'screen_reader_text' => __( 'Posts navigation', 'industrypress' ),
-	) );
 }

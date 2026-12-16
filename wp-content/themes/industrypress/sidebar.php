@@ -1,13 +1,17 @@
 <?php
 /**
- * Sidebar.
+ * Sidebar. Its position comes from the layout settings for the current view.
  *
  * @package IndustryPress
  */
-if ( ! is_active_sidebar( 'sidebar-1' ) ) {
+
+if ( 'none' === industrypress_get_sidebar_position() ) {
 	return;
 }
 ?>
-<aside class="sidebar" aria-label="<?php esc_attr_e( 'Sidebar', 'industrypress' ); ?>">
-	<?php dynamic_sidebar( 'sidebar-1' ); ?>
+<aside class="sidebar widget-area" aria-label="<?php esc_attr_e( 'Sidebar', 'industrypress' ); ?>">
+	<div class="sidebar-inner">
+		<?php industrypress_ad_slot( 'sidebar' ); ?>
+		<?php dynamic_sidebar( 'sidebar-1' ); ?>
+	</div>
 </aside>
