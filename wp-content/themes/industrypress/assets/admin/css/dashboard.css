@@ -19,7 +19,7 @@
 	--ip-warning: #a15c00;
 	--ip-radius: 10px;
 	--ip-shadow: 0 1px 2px rgba(16, 24, 40, 0.05), 0 1px 3px rgba(16, 24, 40, 0.06);
-	margin: 0 0 0 -20px;
+	margin: 0;
 	color: var(--ip-text);
 }
 
@@ -1791,10 +1791,6 @@ body.industrypress-dashboard #wpbody-content > .update-nag {
 }
 
 @media (max-width: 960px) {
-	.ip-wrap {
-		margin-left: -10px;
-	}
-
 	.ip-shell {
 		grid-template-columns: minmax(0, 1fr);
 	}
@@ -1844,10 +1840,6 @@ body.industrypress-dashboard #wpbody-content > .update-nag {
 
 	.ip-field-label {
 		grid-column: 1 / -1;
-	}
-
-	.ip-reset-field {
-		opacity: 1;
 	}
 
 	.ip-grid-2 {

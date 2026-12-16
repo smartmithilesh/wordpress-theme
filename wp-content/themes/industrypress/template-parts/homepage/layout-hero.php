@@ -26,8 +26,11 @@ $industrypress_index = 0;
 					)
 				)
 			);
-			echo '</div><div class="ip-hero-side">';
+			echo '</div>';
 		} else {
+			if ( 1 === $industrypress_index ) {
+				echo '<div class="ip-hero-side">';
+			}
 			$industrypress_side                    = $args['card'];
 			$industrypress_side['style']           = 'horizontal';
 			$industrypress_side['sizes']           = '(max-width: 767px) 35vw, 140px';
@@ -36,6 +39,6 @@ $industrypress_index = 0;
 		}
 		++$industrypress_index;
 	}
-	echo $industrypress_index > 0 ? '</div>' : '';
+	echo $industrypress_index > 1 ? '</div>' : '';
 	?>
 </div>

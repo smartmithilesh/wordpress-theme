@@ -1077,14 +1077,33 @@ h6 {
 	list-style: none;
 }
 
+.sidebar .widget li {
+	margin-block: 0; /* Overrides the block gap of flow-layout lists. */
+}
+
 .sidebar .widget li + li {
 	border-top: 1px solid var(--industrypress-line);
 }
 
-.sidebar .widget li a {
+.sidebar .widget li > a {
 	display: inline-block;
 	padding: 0.5rem 0;
 	text-decoration: none;
+}
+
+/* Latest comments: "Author on Post title" reads as one sentence. */
+.sidebar .wp-block-latest-comments__comment {
+	margin: 0;
+	padding: 0.5rem 0;
+	line-height: 1.5;
+}
+
+.sidebar .wp-block-latest-comments a {
+	text-decoration: none;
+}
+
+.sidebar .wp-block-latest-comments a:hover {
+	text-decoration: underline;
 }
 
 .sidebar .search-field {
@@ -1231,6 +1250,11 @@ h6 {
 	display: grid;
 	grid-template-columns: minmax(0, 2fr) minmax(260px, 1fr);
 	gap: var(--ip-gap);
+}
+
+/* A lead story without side stories uses the full width. */
+.ip-posts--hero:not(:has(> .ip-hero-side)) {
+	grid-template-columns: minmax(0, 1fr);
 }
 
 .ip-hero-side {
@@ -1625,7 +1649,7 @@ h6 {
 /* navigation.js duplicates the headlines and adds .is-animated for a seamless loop. */
 .ip-ticker.is-animated .ip-ticker-track {
 	overflow: hidden;
-	mask-image: linear-gradient(90deg, #000 90%, transparent);
+	mask-image: linear-gradient(90deg, transparent, #000 3%, #000 90%, transparent);
 }
 
 .ip-ticker.is-animated .ip-ticker-list {
@@ -2227,10 +2251,14 @@ h6 {
 	padding-block: 4rem;
 }
 
+.no-results .search-form,
+.error-404 .search-form {
+	max-width: 480px;
+}
+
 .no-results .search-field,
 .error-404 .search-field {
 	width: 100%;
-	max-width: 360px;
 }
 
 /* Social links ------------------------------------------------------------ */

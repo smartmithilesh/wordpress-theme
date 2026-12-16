@@ -465,6 +465,9 @@ function industrypress_toolkit_styles() {
 		. '.ipt-ad-label{display:block;margin-bottom:.25rem;color:var(--industrypress-muted);font-size:.68rem;letter-spacing:.08em;text-transform:uppercase}'
 		. '.ipt-share{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1rem;margin:1.5rem 0;padding-block:1rem;border-block:1px solid var(--industrypress-line)}'
 		. '.ipt-share-label{margin:0;font-weight:700}'
+		. '.ip-content--contained .ipt-share{max-width:var(--industrypress-content-width)}'
+		// The share bar's bottom rule replaces the tags row's top rule.
+		. '.ipt-share+.entry-tags{margin-top:0;padding-top:0;border-top:0}'
 		// Collapse the theme's placement wrapper (and its margins) when every
 		// ad inside it is hidden on the current device.
 		. '@media (min-width:1025px){.ip-ad:not(:has(> :not(.ip-hide-desktop))){display:none}}'
