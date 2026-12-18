@@ -184,7 +184,7 @@ function industrypress_color_settings_sections( $sections ) {
 			'color_scheme'  => array(
 				'type'        => 'radio',
 				'label'       => __( 'Light and dark mode', 'industrypress' ),
-				'description' => __( '"Follow device setting" uses your colors normally and the built-in dark palette for visitors whose device is set to dark mode.', 'industrypress' ),
+				'description' => __( '"Follow device setting" uses your colors normally and the configurable dark palette for visitors whose device is set to dark mode.', 'industrypress' ),
 				'default'     => 'light',
 				'choices'     => array(
 					'light' => __( 'Always use the colors below', 'industrypress' ),

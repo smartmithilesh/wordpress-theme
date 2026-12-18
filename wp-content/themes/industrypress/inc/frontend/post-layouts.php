@@ -102,6 +102,10 @@ function industrypress_card_image( $args ) {
 	if ( ! industrypress_card_shows( $args, 'image' ) || ! has_post_thumbnail() ) {
 		return;
 	}
+	// An explicit builder selection takes precedence over layout-specific defaults.
+	if ( ! empty( $args['section_image_size'] ) && 'default' !== $args['section_image_size'] ) {
+		$args['image_size'] = $args['section_image_size'];
+	}
 	$attributes = array( 'class' => 'ip-card-img' );
 	if ( $args['sizes'] && industrypress_get_setting( 'perf_responsive_sizes' ) ) {
 		$attributes['sizes'] = $args['sizes'];

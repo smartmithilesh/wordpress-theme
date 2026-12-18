@@ -9,7 +9,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'INDUSTRYPRESS_VERSION', '1.1.0' );
+define( 'INDUSTRYPRESS_VERSION', '1.2.0' );
 
 $industrypress_inc = get_template_directory() . '/inc/';
 

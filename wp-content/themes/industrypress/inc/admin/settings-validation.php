@@ -163,7 +163,7 @@ function industrypress_sanitize_typography( $value, $default ) {
 		$clean[ $size_key ] = ( '' === $size || ! is_numeric( $size ) ) ? ( 'size' === $size_key ? $default['size'] : '' ) : max( 8, min( 120, round( (float) $size, 1 ) ) );
 	}
 
-	$weights         = array_keys( industrypress_font_weight_choices() );
+	$weights         = array_map( 'strval', array_keys( industrypress_font_weight_choices() ) );
 	$weight          = isset( $value['weight'] ) ? (string) $value['weight'] : '';
 	$clean['weight'] = in_array( $weight, $weights, true ) ? $weight : $default['weight'];
 

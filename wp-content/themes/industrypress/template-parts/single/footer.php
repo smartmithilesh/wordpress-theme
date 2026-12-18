@@ -17,13 +17,20 @@ if ( $industrypress_s['single_tags'] ) {
 
 if ( $industrypress_s['author_bio'] ) {
 	$industrypress_bio = get_the_author_meta( 'description' );
-	if ( $industrypress_bio ) {
+	if ( $industrypress_bio || $industrypress_s['author_more'] ) {
+		$industrypress_avatar = $industrypress_s['author_avatar'] ? get_avatar( get_the_author_meta( 'ID' ), 96 ) : '';
+		$industrypress_url    = get_author_posts_url( get_the_author_meta( 'ID' ) );
 		?>
-		<section class="author-bio" aria-label="<?php esc_attr_e( 'About the author', 'industrypress' ); ?>">
-			<?php echo get_avatar( get_the_author_meta( 'ID' ), 96 ); ?>
+		<section class="author-bio<?php echo $industrypress_avatar ? '' : ' ip-no-avatar'; ?>" aria-label="<?php esc_attr_e( 'About the author', 'industrypress' ); ?>">
+			<?php echo wp_kses_post( $industrypress_avatar ); ?>
 			<div>
-				<h2><a href="<?php echo esc_url( get_author_posts_url( get_the_author_meta( 'ID' ) ) ); ?>"><?php echo esc_html( get_the_author() ); ?></a></h2>
-				<p><?php echo wp_kses_post( $industrypress_bio ); ?></p>
+				<h2><a href="<?php echo esc_url( $industrypress_url ); ?>"><?php echo esc_html( get_the_author() ); ?></a></h2>
+				<?php if ( $industrypress_bio ) : ?>
+					<p><?php echo wp_kses_post( $industrypress_bio ); ?></p>
+				<?php endif; ?>
+				<?php if ( $industrypress_s['author_more'] ) : ?>
+					<a href="<?php echo esc_url( $industrypress_url ); ?>"><?php esc_html_e( 'More articles by this author', 'industrypress' ); ?></a>
+				<?php endif; ?>
 			</div>
 		</section>
 		<?php

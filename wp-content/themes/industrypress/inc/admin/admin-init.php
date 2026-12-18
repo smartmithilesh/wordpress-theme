@@ -35,6 +35,7 @@ require_once $industrypress_admin_dir . 'archive-settings.php';
 require_once $industrypress_admin_dir . 'advertisement-settings.php';
 require_once $industrypress_admin_dir . 'social-settings.php';
 require_once $industrypress_admin_dir . 'performance-settings.php';
+require_once $industrypress_admin_dir . 'design-settings.php';
 
 // Shared by the dashboard and the category screen.
 require_once $industrypress_admin_dir . 'admin-fields.php';

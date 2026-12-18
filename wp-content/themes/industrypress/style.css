@@ -3,7 +3,7 @@ Theme Name: IndustryPress
 Author: Mithilesh Singh
 Author URI: https://github.com/smartmithilesh
 Description: A fast, accessible news and magazine theme for professional publishers. Includes a Theme Options dashboard (Appearance › IndustryPress) with a drag-and-drop header builder, a homepage section builder, typography and color controls, layout settings for blog, archive and single posts, and settings import/export. No external requests, no bundled tracking.
-Version: 1.1.0
+Version: 1.2.0
 Requires at least: 7.0
 Tested up to: 7.2
 Requires PHP: 7.4
@@ -598,18 +598,36 @@ h6 {
 	display: none;
 }
 
+.ip-nav--primary .ip-menu :is(.current-menu-item, .current-menu-ancestor) > a {
+	background: var(--ip-nav-active-bg, transparent);
+	color: var(--ip-nav-active-color, var(--industrypress-accent));
+}
+
+.ip-nav--primary .ip-menu li > a:is(:hover, :focus-visible) {
+	background: var(--ip-nav-hover-bg, transparent);
+	color: var(--ip-nav-hover-color, var(--industrypress-accent));
+}
+
 /* Desktop dropdowns */
 @media (min-width: 1025px) {
+	.ip-nav--primary .ip-menu > li > a {
+		padding-inline: var(--ip-nav-item-spacing, 14px);
+	}
+
+	.ip-header-zone--left .ip-nav--primary .ip-menu > li:first-child > a {
+		padding-inline-start: 0;
+	}
+
 	.ip-nav--primary .sub-menu {
 		position: absolute;
 		top: 100%;
 		left: 0;
 		z-index: 60;
-		min-width: 220px;
+		min-width: var(--ip-nav-dropdown-width, 220px);
 		padding: 0.4rem 0;
 		border-top: 3px solid var(--industrypress-accent);
-		background: var(--industrypress-paper);
-		color: var(--industrypress-ink);
+		background: var(--ip-nav-dropdown-bg, var(--industrypress-paper));
+		color: var(--ip-nav-dropdown-color, var(--industrypress-ink));
 		box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
 		visibility: hidden;
 		opacity: 0;
@@ -853,6 +871,8 @@ h6 {
 }
 
 .ip-mobile-panel {
+	background: var(--ip-mobile-panel-bg, var(--industrypress-header-bg));
+	color: var(--ip-mobile-panel-color, var(--industrypress-header-text));
 	max-height: calc(100vh - 60px - var(--ip-admin-offset));
 	overflow-y: auto;
 	padding-bottom: 1rem;
@@ -864,9 +884,13 @@ h6 {
 
 .ip-nav--mobile .ip-menu a,
 .ip-nav--mobile .ip-menu > li:first-child > a {
-	padding: 0.7rem 0;
+	padding: var(--ip-mobile-item-padding, 11px) 0;
 	border-bottom: 1px solid var(--industrypress-line);
 	font-weight: 700;
+}
+
+.ip-nav--mobile .ip-menu :is(.current-menu-item, .current-menu-ancestor) > a {
+	color: var(--ip-mobile-active-color, var(--industrypress-accent));
 }
 
 .ip-nav--mobile .sub-menu a {
@@ -1503,7 +1527,7 @@ h6 {
 .ip-card--featured {
 	overflow: hidden;
 	border-radius: var(--industrypress-radius);
-	background: var(--industrypress-ink);
+	background: #101820;
 	color: #fff;
 }
 
@@ -1560,7 +1584,7 @@ h6 {
 	.ip-card--featured.has-image .ip-card-overlay {
 		position: static;
 		padding: 1rem;
-		background: var(--industrypress-ink);
+		background: #101820;
 	}
 }
 
@@ -1702,9 +1726,19 @@ h6 {
 	padding-top: calc(var(--industrypress-spacing) * 1.5);
 }
 
+.ip-section.has-text-color {
+	color: var(--ip-section-text);
+}
+
 .ip-section.has-background {
+	background: var(--ip-section-bg);
 	margin-top: calc(var(--industrypress-spacing) * 1.5);
 	padding-block: calc(var(--industrypress-spacing) * 1.5);
+}
+
+.ip-section.ip-section--spaced {
+	margin-top: var(--ip-section-gap);
+	padding-top: 0;
 }
 
 .ip-section--breaking {
@@ -2378,15 +2412,15 @@ h6 {
 	color: var(--industrypress-footer-link);
 }
 
-.site-footer a:hover {
-	color: var(--industrypress-footer-link);
-	opacity: 0.8;
+.site-footer a:is(:hover, :focus-visible) {
+	color: var(--ip-footer-hover-color, var(--industrypress-footer-link));
+	text-decoration: underline;
 }
 
 .footer-widgets {
 	display: grid;
 	grid-template-columns: var(--ip-footer-columns, 1fr 1fr 1fr);
-	gap: 2rem;
+	gap: 2rem var(--ip-footer-column-gap, 32px);
 	padding-block: var(--industrypress-footer-padding);
 }
 
@@ -2397,6 +2431,8 @@ h6 {
 .footer-widgets .widget-title,
 .footer-widgets .widget h2,
 .footer-widgets .wp-block-heading {
+	font-size: var(--ip-footer-heading-size, 20px);
+	text-transform: var(--ip-footer-heading-case, none);
 	color: var(--industrypress-footer-heading);
 	border-bottom-color: rgba(255, 255, 255, 0.2);
 }
@@ -2609,4 +2645,48 @@ h6 {
 	.content-layout.has-sidebar {
 		grid-template-columns: 1fr;
 	}
+}
+
+/* Single article reading progress. */
+.ip-reading-progress {
+	appearance: none;
+	position: fixed;
+	z-index: 65;
+	top: var(--ip-admin-offset);
+	left: 0;
+	width: 100%;
+	height: var(--ip-progress-height, 4px);
+	border: 0;
+	background: transparent;
+	color: var(--ip-progress-color, var(--industrypress-accent));
+	pointer-events: none;
+}
+
+.ip-reading-progress::-webkit-progress-bar { background: transparent; }
+.ip-reading-progress::-webkit-progress-value { background: currentColor; }
+.ip-reading-progress::-moz-progress-bar { background: currentColor; }
+
+.author-bio.ip-no-avatar { grid-template-columns: minmax(0, 1fr); }
+
+@media print {
+	.ip-reading-progress { display: none; }
+}
+
+.ip-section.ip-cards-outlined .ip-card {
+	outline: 1px solid var(--industrypress-line);
+	outline-offset: -1px;
+	border-radius: var(--industrypress-radius);
+}
+
+.ip-section.ip-cards-soft .ip-card:not(.ip-card--overlay, .ip-card--featured) {
+	background: var(--industrypress-soft);
+	border-radius: var(--industrypress-radius);
+}
+
+.ip-section:is(.ip-cards-soft, .ip-cards-outlined) .ip-card:not(.ip-card--overlay, .ip-card--featured) {
+	padding: 1rem;
+}
+
+.ip-section.ip-cards-soft:not(.has-text-color) .ip-card:not(.ip-card--overlay, .ip-card--featured) {
+	color: var(--industrypress-ink);
 }

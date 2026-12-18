@@ -106,10 +106,32 @@ function industrypress_dynamic_css() {
 		'--industrypress-image-ratio'      => isset( $ratios[ $s['image_ratio'] ] ) ? $ratios[ $s['image_ratio'] ] : '16 / 10',
 	);
 
+	// Empty color overrides inherit the active palette, including in dark mode.
+	foreach ( array(
+		'nav_hover_color', 'nav_hover_bg', 'nav_active_color', 'nav_active_bg',
+		'nav_dropdown_bg', 'nav_dropdown_color', 'mobile_panel_bg', 'mobile_panel_color',
+		'mobile_active_color', 'footer_hover_color', 'progress_color',
+	) as $key ) {
+		$vars[ '--ip-' . str_replace( '_', '-', $key ) ] = $hex( $s[ $key ], '' );
+	}
+	foreach ( array( 'nav_item_spacing', 'nav_dropdown_width', 'mobile_item_padding', 'footer_column_gap', 'footer_heading_size', 'progress_height' ) as $key ) {
+		$vars[ '--ip-' . str_replace( '_', '-', $key ) ] = $px( $s[ $key ] );
+	}
+	$heading_case = 'inherit' === $s['footer_heading_case'] ? $s['typo_headings']['transform'] : $s['footer_heading_case'];
+	$vars['--ip-footer-heading-case'] = isset( industrypress_text_transform_choices()[ $heading_case ] ) ? $heading_case : 'none';
+
 	$css = ':root{' . industrypress_css_declarations( $vars ) . '}';
 
 	if ( 'auto' === $s['color_scheme'] ) {
-		$dark = industrypress_color_tokens( industrypress_dark_palette() );
+		$palette = industrypress_dark_palette();
+		foreach ( $palette as $key => $default ) {
+			$palette[ $key ] = $hex( $s[ 'dark_' . $key ] ?? '', $default );
+		}
+		$dark = industrypress_color_tokens( $palette );
+		if ( empty( $s['button_background'] ) ) {
+			$dark['--industrypress-button-bg'] = $dark['--industrypress-accent'];
+			$dark['--industrypress-button-text'] = $dark['--industrypress-paper'];
+		}
 		$css .= '@media (prefers-color-scheme: dark){:root{' . industrypress_css_declarations( $dark ) . 'color-scheme:dark}}';
 	} elseif ( industrypress_is_dark_color( $vars['--industrypress-paper'] ) ) {
 		$css .= ':root{color-scheme:dark}';

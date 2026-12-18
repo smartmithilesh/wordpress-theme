@@ -23,7 +23,7 @@ function industrypress_enqueue_assets() {
 		'strategy'  => $s['perf_defer_scripts'] ? 'defer' : null,
 	);
 
-	wp_enqueue_style( 'industrypress-style', get_stylesheet_uri(), array(), INDUSTRYPRESS_VERSION );
+	wp_enqueue_style( 'industrypress-style', get_template_directory_uri() . '/style.css', array(), INDUSTRYPRESS_VERSION );
 
 	wp_enqueue_script( 'industrypress-navigation', $uri . 'navigation.js', array(), INDUSTRYPRESS_VERSION, $args );
 

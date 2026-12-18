@@ -3,7 +3,7 @@ Contributors: smartmithilesh
 Requires at least: 7.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.1.0
+Stable tag: 1.2.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -62,6 +62,14 @@ No. IndustryPress Toolkit is optional.
 Yes. See docs/theme-options.md for the settings schema, field types and hooks.
 
 == Changelog ==
+
+= 1.2.0 =
+* Header Builder now controls primary menu states, item padding, dropdowns and mobile menu styling.
+* Footer Builder adds column spacing, heading size and capitalization, and link hover color.
+* Homepage Builder adds per-section card appearance, image size and spacing.
+* Single Post Settings adds reading progress, author avatars and author archive links.
+* Colors & Styling adds an editable device dark palette.
+* Fixed font weight validation, section colors, dark link contrast and parent stylesheet loading under child themes.
 
 = 1.1.0 =
 * New Theme Options dashboard under Appearance › IndustryPress with settings search, per-setting and per-page reset, import and export.

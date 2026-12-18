@@ -1,0 +1,93 @@
+/*
+Theme Name: IndustryPress Child
+Description: Global Textile Times masthead, homepage, article and category designs.
+Template: industrypress
+Version: 1.1.0
+Text Domain: industrypress-child
+*/
+
+/* Global Textile Times masthead */
+#masthead .secondary-menu a { padding-block:9px }
+#masthead .secondary-menu li:last-child a { padding-right:0 }
+#masthead .ip-date { font-size:11px; letter-spacing:.08em }
+#masthead .site-title { font-size:clamp(36px,4.3vw,60px) }
+#masthead .brand-copy, #masthead .ip-mobile-brand { position:relative; padding-left:clamp(62px,6.3vw,88px) }
+#masthead .brand-copy::before, #masthead .ip-mobile-brand::before {
+ content:""; position:absolute; left:0; top:50%; width:clamp(48px,5vw,70px); aspect-ratio:1;
+ transform:translateY(-50%); clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%);
+ background:repeating-linear-gradient(45deg,var(--industrypress-accent) 0 8%,transparent 8% 12%),
+ repeating-linear-gradient(-45deg,var(--industrypress-highlight) 0 8%,transparent 8% 12%);
+}
+#masthead .site-description { font:600 11px/1.3 Arial,sans-serif; text-transform:uppercase; letter-spacing:.21em; opacity:1; margin:7px 0 0 3px }
+#masthead .ip-el--search .search-field { width:clamp(155px,18vw,260px) }
+#masthead .ip-header-row--bottom .ip-header-row-inner { min-height:0 }
+#masthead .ip-mobile-header { border-bottom:3px solid var(--industrypress-line) }
+#masthead .ip-mobile-brand { padding-left:clamp(30px,9vw,44px) }
+#masthead .ip-mobile-brand::before { width:clamp(25px,7.5vw,36px) }
+#masthead .ip-mobile-brand .site-title { font-size:clamp(17px,5.35vw,32px) }
+@media(max-width:950px){
+ #masthead .site-description { letter-spacing:.11em; font-size:10px }
+}
+/* Global Textile Times front page */
+.ip-homepage .ip-section-header { align-items:center; padding:0; border:0; margin-bottom:20px; flex-wrap:nowrap }
+.ip-homepage .ip-section-header::after { content:""; flex:1; height:1px; background:var(--industrypress-line) }
+.ip-homepage .ip-section-title { padding-left:13px; border-left:5px solid var(--industrypress-accent) }
+.ip-homepage .entry-meta { font-size:12px; margin-top:7px }
+.ip-homepage .ip-hero-lead .ip-card-overlay { padding:20px }
+.ip-homepage .ip-hero-side .ip-card-title { font-size:clamp(17px,1.32vw,20px) }
+.ip-homepage .ip-hero-side .ip-card:last-child { border:0; padding-bottom:0 }
+.ip-homepage .ip-hero-lead .ip-card-media { border-radius:0 }
+@media(min-width:768px){
+ .ip-homepage .ip-hero-lead :is(.ip-card,.ip-card-media,img) { height:100% }
+ .ip-homepage .ip-hero-lead .ip-card-media { position:absolute; inset:0 }
+ .ip-homepage .ip-hero-lead img { object-fit:cover }
+ .ip-homepage .ip-hero-lead .ip-card { min-height:400px; display:flex; align-items:flex-end }
+ .ip-homepage .ip-hero-lead .ip-card-overlay { position:relative; width:100%; padding:110px 5% 5%; }
+ .ip-homepage .ip-hero-lead .ip-card-title { font-size:clamp(30px,3vw,44px); text-wrap:balance }
+ .ip-homepage .ip-hero-side { align-content:space-between }
+}
+@media(min-width:1025px){
+ .ip-homepage .ip-posts--hero:has(.ip-hero-side) { grid-template-columns:1.7fr 1fr; gap:30px }
+ .ip-homepage .ip-hero-side .ip-card.has-image { grid-template-columns:32% 1fr; align-items:center }
+}
+@media(max-width:767px){
+ .ip-homepage .ip-hero-side { grid-template-columns:1fr }
+ .ip-homepage .ip-hero-side .ip-card.has-image { grid-template-columns:30% 1fr; gap:14px }
+ .ip-homepage .ip-hero-lead .ip-card-title { font-size:26px }
+}
+/* GTT articles and sections */
+:is(.category,.single-post) .sidebar .widget { border:0; padding:22px; background:var(--industrypress-soft); border-radius:var(--industrypress-radius); margin:0 0 24px }
+:is(.category,.single-post) .sidebar .wp-block-heading,.single-post .related-posts .section-heading {
+ padding:0 0 0 11px; border:0; border-left:4px solid var(--industrypress-accent); margin:0 0 16px;
+}
+:is(.category,.single-post) .sidebar ul { list-style:none; margin:0; padding:0 }
+:is(.category,.single-post) .sidebar li { margin:0; padding:14px 0; border:0; border-top:1px solid var(--industrypress-line) }
+:is(.category,.single-post) .sidebar li a { text-decoration:none }
+:is(.category,.single-post) .sidebar .wp-block-latest-posts { counter-reset:story }
+:is(.category,.single-post) .sidebar .wp-block-latest-posts li { display:flex; gap:12px; font:700 17px/1.32 Georgia,serif }
+:is(.category,.single-post) .sidebar .wp-block-latest-posts li::before { counter-increment:story; content:counter(story,decimal-leading-zero); color:var(--industrypress-accent); font:italic 700 22px/1 Georgia,serif }
+:is(.category,.single-post) .sidebar .wp-block-categories li { padding:9px 0; font-weight:600 }
+:is(.category,.single-post) .sidebar .wp-block-categories a { display:block }
+:is(.category,.single-post) .sidebar .wp-block-categories a::after { content:"→"; float:right; color:var(--industrypress-accent) }
+.single-post h1.entry-title { margin:0 0 16px; text-wrap:balance }
+.single-post .entry-thumbnail img { width:100%; aspect-ratio:2/1; object-fit:cover; object-position:center 40%; border-radius:var(--industrypress-radius) }
+.single-post .single-article .entry-content { margin:28px auto }
+.single-post .entry-content > p:first-child::first-letter { float:left; font:bold 3.3em/.85 Georgia,serif; margin: .09em 8px 0 0; color:var(--industrypress-accent) }
+.single-post .entry-content > p:last-child > em:only-child { font:italic 14px/1.6 Arial,sans-serif; color:var(--industrypress-muted) }
+.single-post .ipt-share { padding-block:16px; border-block:1px solid var(--industrypress-line) }
+.single-post .comment-respond { background:var(--industrypress-soft); padding:5%; border-radius:var(--industrypress-radius) }
+.category .ip-archive-header { padding:0 0 18px; margin-bottom:24px; border-bottom:1px solid var(--industrypress-line) }
+.category .ip-archive-header .page-title { margin:0; padding-left:16px; border-left:6px solid var(--industrypress-accent); overflow-wrap:anywhere }
+.category .archive-grid .entry-summary { font-size:15px; line-height:1.55; }
+.category .archive-grid .ip-card-title { font-size:22px }
+@media(min-width:768px){
+ .category .archive-grid .ip-card:first-child.has-image { grid-column:1/-1; display:grid; grid-template-columns:1.22fr 1fr; align-items:center; padding:0; background:var(--industrypress-soft); border-radius:var(--industrypress-radius); overflow:hidden }
+ .category .archive-grid .ip-card:first-child.has-image .ip-card-media { border-radius:0; height:100% }
+ .category .archive-grid .ip-card:first-child.has-image img { height:100%; object-fit:cover }
+ .category .archive-grid .ip-card:first-child.has-image .ip-card-body { padding:26px }
+ .category .archive-grid .ip-card:first-child.has-image .ip-card-title a { font-size:clamp(25px,2vw,32px) }
+}
+@media(max-width:767px){
+ :is(.single-post,.category) .content-layout { margin-top:24px }
+ .single-post .entry-thumbnail img { aspect-ratio:1.5 }
+}

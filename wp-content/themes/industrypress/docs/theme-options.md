@@ -171,3 +171,15 @@ The classes `ip-hide-desktop`, `ip-hide-tablet` and `ip-hide-mobile` hide an ele
 - Imports accept only a JSON document (a `.json` file of up to 1 MB, or pasted text). Only options registered through the schema are written, and every value runs through the same validator as a normal save. Unknown keys are dropped, and nothing in the file is executed or included.
 - Only `code` fields can store scripts, and only when the saving user has `unfiltered_html`.
 - The theme makes no requests to third-party services. Fonts are system font stacks, and the share links of the companion plugin are plain links.
+
+## Design controls in 1.2
+
+Open **Appearance → IndustryPress**. The controls below use the same option, validation, page reset and export process as existing fields.
+
+- **Header Builder** → **Primary navigation** controls active, hover and keyboard focus colors, horizontal link padding and desktop dropdown colors and width. **Mobile menu appearance** controls the compact and centered mobile panels. Builder rows use their own navigation styles.
+- **Footer Builder** → **Widget and link styles** controls the column gap, heading size and capitalization and keyboard focus and hover color.
+- **Homepage Builder** → expand a section. Card appearance adds an outline or a tinted surface to the existing card style. Some layouts choose a specific card structure. Image size selects the initial WordPress image source. The browser can still choose a different resolution from the responsive set. Blank spacing keeps the layout default. Zero removes the gap above the section.
+- **Single Post Settings** → **Reading progress and author details**. The bar tracks the distance until the end of the article enters the viewport. It stays hidden when the article already fits. Enable Author biography to show profile information. The optional author archive link can display the box even without a profile description.
+- **Colors & Styling** → **Dark palette** controls device dark mode. Enable Follow device setting to use it. Explicit component color overrides apply in both modes. Leave these empty to inherit the palette where available.
+
+The parent registers its own stylesheet as `industrypress-style`. Child themes should enqueue their own stylesheet with that dependency.

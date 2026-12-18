@@ -94,3 +94,21 @@ function industrypress_heading_anchors( $content ) {
 	);
 }
 add_filter( 'the_content', 'industrypress_heading_anchors', 20 );
+
+/** Only load the progress indicator for readable single posts. */
+function industrypress_reading_progress() {
+	if ( ! is_singular( 'post' ) || post_password_required() || ! industrypress_get_setting( 'reading_progress' ) ) {
+		return;
+	}
+	wp_enqueue_script(
+		'industrypress-reading-progress',
+		get_template_directory_uri() . '/assets/js/reading-progress.js',
+		array(),
+		INDUSTRYPRESS_VERSION,
+		array( 'strategy' => 'defer', 'in_footer' => true )
+	);
+	?>
+	<progress class="ip-reading-progress" value="0" max="100" aria-label="<?php esc_attr_e( 'Reading progress', 'industrypress' ); ?>" hidden></progress>
+	<?php
+}
+add_action( 'wp_body_open', 'industrypress_reading_progress' );

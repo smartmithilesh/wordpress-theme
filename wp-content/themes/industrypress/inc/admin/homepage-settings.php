@@ -221,6 +221,9 @@ function industrypress_homepage_section_base( $type = 'latest' ) {
 		'order'        => 'date',
 		'layout'       => 'grid',
 		'card_style'   => 'default',
+		'card_surface' => 'default',
+		'image_size'   => 'default',
+		'section_gap'  => '',
 		'columns'      => 'default',
 		'days'         => 7,
 		'show_image'   => true,
@@ -323,6 +326,9 @@ function industrypress_sanitize_homepage_sections( $sections ) {
 			'order'        => $pick( 'order', $orders ),
 			'layout'       => $pick( 'layout', $layouts ),
 			'card_style'   => $pick( 'card_style', $styles ),
+			'card_surface' => $pick( 'card_surface', industrypress_homepage_card_surfaces() ),
+			'image_size'   => $pick( 'image_size', industrypress_homepage_image_sizes() ),
+			'section_gap'  => isset( $section['section_gap'] ) && is_numeric( $section['section_gap'] ) ? max( 0, min( 160, (int) $section['section_gap'] ) ) : '',
 			'columns'      => $pick( 'columns', $columns ),
 			'days'         => isset( $section['days'] ) ? min( 365, max( 1, absint( $section['days'] ) ) ) : $base['days'],
 			'show_image'   => $flag( 'show_image' ),
@@ -450,6 +456,7 @@ function industrypress_render_homepage_builder_field( $name, $sections ) {
 function industrypress_render_homepage_section_row( $name, $section, $is_new = false ) {
 	$types      = industrypress_homepage_section_types();
 	$type       = $section['type'];
+	$section    = wp_parse_args( $section, industrypress_homepage_section_base( $type ) );
 	$base       = $name . '[' . $section['id'] . ']';
 	$uid        = 'ip-hps-' . $section['id'];
 	$queried    = array_keys(
@@ -516,6 +523,9 @@ function industrypress_render_homepage_section_row( $name, $section, $is_new = f
 				industrypress_hps_select( $base, 'order', __( 'Post ordering', 'industrypress' ), $section, industrypress_homepage_orders(), array_diff( $queried, array( 'trending', 'popular', 'most_commented' ) ) );
 				industrypress_hps_select( $base, 'layout', __( 'Layout', 'industrypress' ), $section, industrypress_homepage_layouts(), $queried );
 				industrypress_hps_select( $base, 'card_style', __( 'Card style', 'industrypress' ), $section, industrypress_card_style_choices_with_default(), $queried );
+				industrypress_hps_select( $base, 'card_surface', __( 'Card appearance', 'industrypress' ), $section, industrypress_homepage_card_surfaces(), $queried );
+				industrypress_hps_select( $base, 'image_size', __( 'Featured image size', 'industrypress' ), $section, industrypress_homepage_image_sizes(), $queried );
+				industrypress_hps_number( $base, 'section_gap', __( 'Space above section (px, blank for default)', 'industrypress' ), $section, 0, 160, array_keys( $types ) );
 				industrypress_hps_select( $base, 'columns', __( 'Columns', 'industrypress' ), $section, industrypress_column_choices_with_default(), $queried );
 				?>
 				<fieldset class="ip-hps-field ip-hps-checks" data-types="<?php echo esc_attr( implode( ' ', $queried ) ); ?>">
@@ -650,4 +660,25 @@ function industrypress_hps_color( $base, $key, $label, $section ) {
 		<input type="text" class="ip-color-input" id="<?php echo esc_attr( $id ); ?>" name="<?php echo esc_attr( $base . '[' . $key . ']' ); ?>" value="<?php echo esc_attr( $section[ $key ] ); ?>" data-default-color="">
 	</p>
 	<?php
+}
+
+/** Registered image sources for homepage cards. */
+function industrypress_homepage_image_sizes() {
+	return array(
+		'default'                => __( 'Layout default', 'industrypress' ),
+		'industrypress-card'     => __( 'Card (640×420)', 'industrypress' ),
+		'industrypress-wide'     => __( 'Wide (960×620)', 'industrypress' ),
+		'industrypress-portrait' => __( 'Portrait (720×920)', 'industrypress' ),
+		'medium_large'           => __( 'Medium large', 'industrypress' ),
+		'large'                  => __( 'Large', 'industrypress' ),
+	);
+}
+
+/** Card treatments independent of the section's layout. */
+function industrypress_homepage_card_surfaces() {
+	return array(
+		'default'  => __( 'Layout default', 'industrypress' ),
+		'outlined' => __( 'Outlined', 'industrypress' ),
+		'soft'     => __( 'Tinted background', 'industrypress' ),
+	);
 }

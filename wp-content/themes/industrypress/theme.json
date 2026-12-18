@@ -32,7 +32,6 @@
 			"lineHeight": "1.65"
 		},
 		"elements": {
-			"link": { "color": { "text": "#1d1d1f" } },
 			"heading": { "typography": { "fontWeight": "700", "lineHeight": "1.15" } }
 		}
 	}

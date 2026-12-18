@@ -178,6 +178,13 @@ function industrypress_render_homepage_section( $section ) {
 	if ( empty( $section['mobile'] ) ) {
 		$classes[] = 'ip-hide-mobile';
 	}
+	if ( ! empty( $section['card_surface'] ) && in_array( $section['card_surface'], array( 'outlined', 'soft' ), true ) ) {
+		$classes[] = 'ip-cards-' . $section['card_surface'];
+	}
+	if ( isset( $section['section_gap'] ) && is_numeric( $section['section_gap'] ) ) {
+		$classes[] = 'ip-section--spaced';
+		$style    .= '--ip-section-gap:' . max( 0, min( 160, (int) $section['section_gap'] ) ) . 'px;';
+	}
 	if ( $section['background'] ) {
 		$classes[] = 'has-background';
 		$style    .= '--ip-section-bg:' . sanitize_hex_color( $section['background'] ) . ';';
@@ -272,6 +279,7 @@ function industrypress_homepage_card_args( $section ) {
 	}
 
 	return array(
+		'section_image_size' => $section['image_size'] ?? 'default',
 		'style' => $style,
 		'show'  => $show,
 		'badge' => 'sponsored' === $section['type'] ? __( 'Sponsored', 'industrypress' ) : '',
