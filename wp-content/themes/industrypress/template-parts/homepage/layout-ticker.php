@@ -13,7 +13,7 @@
 $industrypress_query = $args['query'];
 $industrypress_label = '' !== $args['section']['title'] ? $args['section']['title'] : __( 'Breaking', 'industrypress' );
 ?>
-<div class="ip-ticker breaking-news-inner">
+<div class="ip-ticker breaking-news-inner" data-speed="<?php echo esc_attr( industrypress_get_setting( 'ticker_speed' ) ); ?>">
 	<h2 class="ip-ticker-label"><?php echo esc_html( $industrypress_label ); ?></h2>
 	<div class="ip-ticker-track">
 		<ul class="ip-ticker-list">

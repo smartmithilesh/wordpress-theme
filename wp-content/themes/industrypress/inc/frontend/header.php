@@ -85,6 +85,10 @@ function industrypress_render_header() {
 	$s      = industrypress_get_settings();
 	$layout = (array) $s['header_layout'];
 	$rows   = industrypress_header_rows();
+	if ( $s['reader_theme'] ) {
+		$mode_row = $s['top_bar_enabled'] ? 'top' : 'main';
+		$layout[ $mode_row ]['right'][] = array( 'id' => 'mode', 'desktop' => true, 'tablet' => true, 'mobile' => true );
+	}
 
 	$attributes = '';
 	if ( 'off' !== $s['header_sticky'] ) {
@@ -379,6 +383,7 @@ function industrypress_render_mobile_header() {
 					if ( $s['mobile_secondary_nav'] ) {
 						echo industrypress_secondary_menu_html( 'mobile-secondary-menu' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- wp_nav_menu() output.
 					}
+					industrypress_mode_button();
 					if ( $s['mobile_social'] && $s['social_header'] ) {
 						industrypress_social_links( 'menu' );
 					}
@@ -386,6 +391,7 @@ function industrypress_render_mobile_header() {
 				</nav>
 			</div>
 		<?php else : ?>
+			<?php industrypress_mode_button(); ?>
 			<nav class="ip-mobile-strip" aria-label="<?php esc_attr_e( 'Mobile', 'industrypress' ); ?>">
 				<?php echo industrypress_primary_menu_html( 'mobile-menu' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- wp_nav_menu() output. ?>
 			</nav>

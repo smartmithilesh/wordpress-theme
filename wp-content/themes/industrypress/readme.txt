@@ -3,7 +3,7 @@ Contributors: smartmithilesh
 Requires at least: 7.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.2.0
+Stable tag: 2.0.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -62,6 +62,18 @@ No. IndustryPress Toolkit is optional.
 Yes. See docs/theme-options.md for the settings schema, field types and hooks.
 
 == Changelog ==
+
+= 2.0.0 =
+* Publication design presets, responsive previews, reader tools, dark mode switch, archive filters, infinite scrolling, gallery and carousel layouts.
+
+= 1.3.0 =
+* Optional category post previews in the desktop primary navigation, with adjustable post count and thumbnails.
+
+= 1.2.2 =
+* Live search now supports WordPress Search blocks, widget areas and dynamically inserted site search fields.
+
+= 1.2.1 =
+* Adds keyboard-accessible live suggestions to theme search forms. Toggle suggestions in Header Builder.
 
 = 1.2.0 =
 * Header Builder now controls primary menu states, item padding, dropdowns and mobile menu styling.

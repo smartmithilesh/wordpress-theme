@@ -27,6 +27,35 @@ function industrypress_enqueue_assets() {
 
 	wp_enqueue_script( 'industrypress-navigation', $uri . 'navigation.js', array(), INDUSTRYPRESS_VERSION, $args );
 
+	if ( $s['nav_category_posts'] && has_nav_menu( 'primary' ) ) {
+		wp_enqueue_script( 'industrypress-category-previews', $uri . 'category-previews.js', array(), INDUSTRYPRESS_VERSION, $args );
+		wp_localize_script(
+			'industrypress-category-previews',
+			'industrypressPreviews',
+			array(
+				'url'     => admin_url( 'admin-ajax.php' ),
+				'loading' => __( 'Loading latest posts…', 'industrypress' ),
+				'error'   => __( 'Preview unavailable. Select the category to see its posts.', 'industrypress' ),
+			)
+		);
+	}
+
+	if ( $s['live_search'] ) {
+		wp_enqueue_script( 'industrypress-live-search', $uri . 'live-search.js', array(), INDUSTRYPRESS_VERSION, $args );
+		wp_localize_script(
+			'industrypress-live-search',
+			'industrypressSearch',
+			array(
+				'url'     => admin_url( 'admin-ajax.php' ),
+				'loading' => __( 'Searching…', 'industrypress' ),
+				'heading' => __( 'Top matches', 'industrypress' ),
+				'empty'   => __( 'No matches. Try a different keyword.', 'industrypress' ),
+				'error'   => __( 'Suggestions unavailable. Press Enter to search.', 'industrypress' ),
+				'all'     => __( 'View all results', 'industrypress' ),
+			)
+		);
+	}
+
 	if ( 'off' !== $s['header_sticky'] ) {
 		wp_enqueue_script( 'industrypress-sticky-header', $uri . 'sticky-header.js', array(), INDUSTRYPRESS_VERSION, $args );
 	}
@@ -37,7 +66,7 @@ function industrypress_enqueue_assets() {
 	} elseif ( is_archive() || is_search() ) {
 		$pagination = $s['archive_pagination'];
 	}
-	if ( 'load_more' === $pagination ) {
+	if ( in_array( $pagination, array( 'load_more', 'infinite' ), true ) ) {
 		wp_enqueue_script( 'industrypress-load-more', $uri . 'load-more.js', array(), INDUSTRYPRESS_VERSION, $args );
 	}
 

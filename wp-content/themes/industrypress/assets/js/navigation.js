@@ -119,7 +119,7 @@
 		Array.prototype.forEach.call( document.querySelectorAll( '.ip-ticker' ), function ( ticker ) {
 			var list = ticker.querySelector( '.ip-ticker-list' );
 			var track = ticker.querySelector( '.ip-ticker-track' );
-			if ( ! list || ! track || list.children.length < 2 || list.scrollWidth <= track.clientWidth * 0.8 ) {
+			if ( ticker.dataset.speed === 'still' || ! list || ! track || list.children.length < 2 || list.scrollWidth <= track.clientWidth * 0.8 ) {
 				return;
 			}
 			var width = list.scrollWidth;
@@ -132,7 +132,7 @@
 				list.appendChild( copy );
 			} );
 			// About 70 pixels per second.
-			ticker.style.setProperty( '--ip-ticker-duration', Math.max( 15, Math.round( width / 70 ) ) + 's' );
+			ticker.style.setProperty( '--ip-ticker-duration', Math.max( 15, Math.round( width / ( { slow: 40, fast: 105 }[ ticker.dataset.speed ] || 70 ) ) ) + 's' );
 			ticker.classList.add( 'is-animated' );
 		} );
 	}

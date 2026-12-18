@@ -17,4 +17,8 @@
 <?php wp_body_open(); ?>
 <div id="page" class="site">
 <a class="skip-link screen-reader-text" href="#primary"><?php esc_html_e( 'Skip to content', 'industrypress' ); ?></a>
-<?php industrypress_render_header(); ?>
+<?php
+industrypress_render_header();
+industrypress_edition_tools();
+industrypress_breadcrumbs();
+?>

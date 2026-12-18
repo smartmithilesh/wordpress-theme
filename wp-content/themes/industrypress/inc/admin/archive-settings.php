@@ -183,6 +183,14 @@ function industrypress_save_category_image( $term_id ) {
 	if ( ! current_user_can( 'edit_term', $term_id ) || ! isset( $_POST['industrypress_image'] ) ) {
 		return;
 	}
+	if ( isset( $_POST['industrypress_accent'] ) && is_string( $_POST['industrypress_accent'] ) ) {
+		$accent = sanitize_hex_color( wp_unslash( $_POST['industrypress_accent'] ) );
+		if ( $accent ) {
+			update_term_meta( $term_id, 'industrypress_accent', $accent );
+		} elseif ( '' === $accent ) {
+			delete_term_meta( $term_id, 'industrypress_accent' );
+		}
+	}
 	$image_id = absint( wp_unslash( $_POST['industrypress_image'] ) );
 	if ( $image_id && wp_attachment_is_image( $image_id ) ) {
 		update_term_meta( $term_id, 'industrypress_image', $image_id );
@@ -192,3 +200,15 @@ function industrypress_save_category_image( $term_id ) {
 }
 add_action( 'created_category', 'industrypress_save_category_image' );
 add_action( 'edited_category', 'industrypress_save_category_image' );
+
+function industrypress_term_accent( $term ) {
+	$edit = $term instanceof WP_Term;
+	$value = $edit ? sanitize_hex_color( get_term_meta( $term->term_id, 'industrypress_accent', true ) ) : '';
+	echo $edit ? '<tr class="form-field"><th>' : '<div class="form-field">';
+	echo '<label for="industrypress-accent">' . esc_html__( 'Category accent', 'industrypress' ) . '</label>';
+	echo $edit ? '</th><td>' : '';
+	printf( '<input id="industrypress-accent" name="industrypress_accent" type="text" class="ip-color-input" placeholder="#1264ab" value="%s">', esc_attr( $value ) );
+	echo $edit ? '</td></tr>' : '</div>';
+}
+add_action( 'category_add_form_fields', 'industrypress_term_accent' );
+add_action( 'category_edit_form_fields', 'industrypress_term_accent' );

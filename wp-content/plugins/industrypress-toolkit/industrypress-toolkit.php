@@ -1,8 +1,8 @@
 <?php
 /**
  * Plugin Name:       IndustryPress Toolkit
- * Description:       Advertisement Manager and share links for the IndustryPress theme. Settings appear in Appearance › IndustryPress.
- * Version:           1.0.0
+ * Description:       Industry publishing, advertising, newsletter and sharing tools. Settings appear in Appearance › IndustryPress.
+ * Version:           2.0.0
  * Requires at least: 7.0
  * Requires PHP:      7.4
  * Author:            Mithilesh Singh
@@ -16,9 +16,8 @@
  * which can contain scripts, and adding share buttons are plugin territory
  * under the WordPress.org theme guidelines, so they live here.
  *
- * This plugin makes no external requests and loads no third-party scripts of
- * its own. Share links are plain links: nothing is contacted until a visitor
- * clicks one.
+ * Share links and newsletter signup are ordinary links. The optional
+ * AdSense integration is off until explicitly enabled and configured.
  *
  * @package IndustryPressToolkit
  */
@@ -27,7 +26,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'INDUSTRYPRESS_TOOLKIT_VERSION', '1.0.0' );
+define( 'INDUSTRYPRESS_TOOLKIT_VERSION', '2.0.0' );
 define( 'INDUSTRYPRESS_TOOLKIT_OPTION', 'industrypress_toolkit_options' );
 
 /**
@@ -427,7 +426,7 @@ function industrypress_toolkit_share_links() {
 
 	$label = trim( (string) $s['share_label'] );
 
-	return '<nav class="ipt-share" aria-label="' . esc_attr( '' !== $label ? $label : __( 'Share', 'industrypress-toolkit' ) ) . '">'
+	return '<nav class="ipt-share' . ( 'floating' === $s['share_position'] ? ' ipt-floating' : '' ) . '" aria-label="' . esc_attr( '' !== $label ? $label : __( 'Share', 'industrypress-toolkit' ) ) . '">'
 		. ( '' !== $label ? '<p class="ipt-share-label">' . esc_html( $label ) . '</p>' : '' )
 		. '<ul class="ip-social ip-social--circle ip-social--brand">' . $items . '</ul></nav>';
 }
@@ -437,7 +436,7 @@ function industrypress_toolkit_share_links() {
  */
 function industrypress_toolkit_share_before() {
 	$s = industrypress_toolkit_settings();
-	if ( in_array( $s['share_position'], array( 'before', 'both' ), true ) ) {
+	if ( in_array( $s['share_position'], array( 'before', 'both', 'floating' ), true ) ) {
 		echo industrypress_toolkit_share_links(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Escaped while built.
 	}
 }
@@ -461,7 +460,9 @@ function industrypress_toolkit_styles() {
 	if ( ! industrypress_toolkit_theme_ready() ) {
 		return;
 	}
-	$css = '.ipt-ad{margin-inline:auto;text-align:center}'
+	$css = '.ipt-signup{padding-block:1.5rem;text-align:center}'
+		. '@media screen and (min-width:1200px){.ipt-floating{position:sticky;top:calc(var(--ip-admin-offset) + var(--ip-sticky-offset,0px) + 8px);z-index:15;background:var(--industrypress-paper);border-radius:var(--industrypress-radius);padding:1rem;box-shadow:0 4px 22px #0002}}'
+		. '.ipt-ad{margin-inline:auto;text-align:center}'
 		. '.ipt-ad-label{display:block;margin-bottom:.25rem;color:var(--industrypress-muted);font-size:.68rem;letter-spacing:.08em;text-transform:uppercase}'
 		. '.ipt-share{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1rem;margin:1.5rem 0;padding-block:1rem;border-block:1px solid var(--industrypress-line)}'
 		. '.ipt-share-label{margin:0;font-weight:700}'
@@ -508,3 +509,7 @@ function industrypress_toolkit_theme_notice() {
 	echo '<div class="notice notice-info is-dismissible"><p>' . esc_html__( 'IndustryPress Toolkit works with the IndustryPress theme. Activate the theme to use the Advertisement Manager and share buttons.', 'industrypress-toolkit' ) . '</p></div>';
 }
 add_action( 'admin_notices', 'industrypress_toolkit_theme_notice' );
+
+require_once __DIR__ . '/publishing.php';
+require_once __DIR__ . '/integrations.php';
+require_once __DIR__ . '/demo.php';

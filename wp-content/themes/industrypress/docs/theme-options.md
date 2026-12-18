@@ -183,3 +183,22 @@ Open **Appearance → IndustryPress**. The controls below use the same option, v
 - **Colors & Styling** → **Dark palette** controls device dark mode. Enable Follow device setting to use it. Explicit component color overrides apply in both modes. Leave these empty to inherit the palette where available.
 
 The parent registers its own stylesheet as `industrypress-style`. Child themes should enqueue their own stylesheet with that dependency.
+
+## Category post previews in 1.3
+
+In **Header Builder → Category post previews**, enable previews, select two to five posts and choose whether to include images. Add categories through **Appearance → Menus → Categories**. Top-level category items with no existing submenu get a disclosure button. Custom URL links and existing submenus are unchanged.
+
+Hover a category, press Down Arrow on the link, or activate the disclosure button. Tab through the preview links and use Escape to close it. The category name still opens its archive. Below 1025px the menu keeps direct category links. Previews load on demand and are reused until the page reloads.
+
+## IndustryPress 2.0
+
+Open Appearance → IndustryPress. Use **Preview changes** to render the current theme settings form in an unsaved desktop, tablet or mobile preview. The preview uses an authenticated POST valid for one page request. Following a link in the preview returns to the saved design. Use **Import / Export** for settings backups. Content, widgets, media and menus are stored separately in WordPress.
+
+- **General Settings** controls typography presets, tablet and mobile gutters, button padding, card text inset and breadcrumbs. Select Custom to use individual typography roles.
+- **Header Builder** includes presets and sticky logos, live search, wide category previews, reader dark mode, topic links and ticker speed. The topic strip uses tags or categories from recently discussed articles. Dark mode preferences are stored locally in the visitor's browser.
+- **Homepage Builder** includes manual carousels, masonry, video and gallery post formats. Publish a post using the corresponding WordPress format for it to qualify. Unique posts already displayed by an earlier section may be skipped.
+- **Single Post Settings** includes reader controls, a heading index, reading progress, adjacent thumbnails and an inline recommendation. The index requires at least two H2–H4 headings. The recommendation uses another post in the same category.
+- **Archive Settings** includes category sorting and post format filters. Choose infinite scroll under archive or blog pagination for automatic loading with a manual fallback. Set a category image and accent in Posts → Categories.
+- **IndustryPress Toolkit** adds Industry to the WordPress admin menu. It supplies the publication archives, newsletter and press release shortcodes, sponsored labels, ad placements and optional demo import. See the plugin readme for details.
+
+The theme relies on WordPress titles and canonical behavior. It does not inject competing SEO metadata. Test caches, accessibility, representative ad scripts and field performance on the target hosting environment before deployment.

@@ -21,6 +21,7 @@ $industrypress_context = isset( $args['context'] ) ? $args['context'] : 'archive
 				}
 			} else {
 				get_template_part( 'template-parts/layout/archive-header' );
+				industrypress_category_browse();
 			}
 
 			if ( have_posts() ) {

@@ -117,6 +117,12 @@ function industrypress_homepage_section_types() {
 				'tag'    => 'editors-pick',
 			),
 		),
+		'gallery' => array(
+			'label'       => __( 'Photo galleries', 'industrypress' ),
+			'description' => __( 'Posts with the Gallery format.', 'industrypress' ),
+			'query'       => true,
+			'defaults'    => array( 'title' => __( 'Photo galleries', 'industrypress' ), 'layout' => 'slider', 'count' => 5 ),
+		),
 		'video'          => array(
 			'label'       => __( 'Video News', 'industrypress' ),
 			'description' => __( 'Posts using the Video post format.', 'industrypress' ),
@@ -181,6 +187,8 @@ function industrypress_homepage_layouts() {
 		'mosaic'  => __( 'Mosaic (one large, four small)', 'industrypress' ),
 		'compact' => __( 'Numbered compact list', 'industrypress' ),
 		'ticker'  => __( 'Headline ticker', 'industrypress' ),
+		'slider'  => __( 'Featured carousel', 'industrypress' ),
+		'masonry' => __( 'Masonry', 'industrypress' ),
 	);
 }
 

@@ -112,3 +112,66 @@ function industrypress_reading_progress() {
 	<?php
 }
 add_action( 'wp_body_open', 'industrypress_reading_progress' );
+
+function industrypress_reader_toolbar() {
+	if ( ! is_singular( 'post' ) || post_password_required() ) {
+		return;
+	}
+	if ( industrypress_get_setting( 'reader_controls' ) ) {
+		?>
+		<div class="ip-reader" hidden>
+			<button type="button" data-scale="-1" aria-label="<?php esc_attr_e( 'Smaller text', 'industrypress' ); ?>">A−</button>
+			<button type="button" data-scale="0"><?php esc_html_e( 'Reset text', 'industrypress' ); ?></button>
+			<button type="button" data-scale="1" aria-label="<?php esc_attr_e( 'Larger text', 'industrypress' ); ?>">A+</button>
+			<button type="button" data-print><?php esc_html_e( 'Print', 'industrypress' ); ?></button>
+		</div>
+		<?php
+	}
+	if ( industrypress_get_setting( 'reader_contents' ) ) {
+		?>
+		<details class="ip-contents" hidden>
+			<summary><?php esc_html_e( 'In this article', 'industrypress' ); ?></summary>
+			<ol></ol>
+		</details>
+		<?php
+	}
+}
+add_action( 'industrypress_before_entry_content', 'industrypress_reader_toolbar' );
+
+function industrypress_inline_story( $content ) {
+	if ( ! is_singular( 'post' ) || ! in_the_loop() || ! is_main_query() || is_feed() || post_password_required() || ! industrypress_get_setting( 'reader_related' ) ) {
+		return $content;
+	}
+	$parts = explode( '</p>', $content, 3 );
+	if ( count( $parts ) < 3 || ! trim( wp_strip_all_tags( $parts[2] ) ) ) {
+		return $content;
+	}
+	$matches = get_posts(
+		array(
+			'category__in' => wp_get_post_categories( get_the_ID() ),
+			'exclude'      => array( get_the_ID() ),
+			'has_password' => false,
+			'numberposts'  => 1,
+		)
+	);
+	if ( $matches ) {
+		$parts[2] = sprintf(
+			'<aside class="ip-inline-story"><strong>%s</strong> <a href="%s">%s</a></aside>',
+			esc_html__( 'Read next', 'industrypress' ),
+			esc_url( get_permalink( $matches[0] ) ),
+			esc_html( get_the_title( $matches[0] ) )
+		) . $parts[2];
+	}
+	return implode( '</p>', $parts );
+}
+add_filter( 'the_content', 'industrypress_inline_story', 19 );
+
+function industrypress_adjacent_image( $html, $format, $link, $post ) {
+	if ( $post && $html && is_singular( 'post' ) && industrypress_get_setting( 'reader_adjacent' ) ) {
+		$thumb = get_the_post_thumbnail( $post, 'thumbnail', array( 'class' => 'ip-adjacent-thumb', 'alt' => '' ) );
+		return str_replace( '<span class="ip-nav-direction">', $thumb . '<span class="ip-nav-direction">', $html );
+	}
+	return $html;
+}
+add_filter( 'previous_post_link', 'industrypress_adjacent_image', 10, 4 );
+add_filter( 'next_post_link', 'industrypress_adjacent_image', 10, 4 );

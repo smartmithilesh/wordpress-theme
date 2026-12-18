@@ -42,6 +42,33 @@ function industrypress_design_sections( $sections ) {
 			'nav_dropdown_width' => $pixels( __( 'Dropdown minimum width', 'industrypress' ), 220, 150, 400 ),
 		),
 	);
+	$sections['category_previews'] = array(
+		'page'        => 'header',
+		'title'       => __( 'Category post previews', 'industrypress' ),
+		'description' => __( 'Show the latest posts when visitors hover over a top-level category in the desktop primary menu. Categories with submenus keep their existing dropdowns.', 'industrypress' ),
+		'priority'    => 77,
+		'fields'      => array(
+			'nav_category_posts'  => array(
+				'type'    => 'checkbox',
+				'label'   => __( 'Show category posts on hover', 'industrypress' ),
+				'default' => false,
+			),
+			'nav_category_count'  => array(
+				'type'    => 'number',
+				'label'   => __( 'Number of posts', 'industrypress' ),
+				'default' => 3,
+				'min'     => 2,
+				'max'     => 5,
+				'show_if' => array( 'nav_category_posts', true ),
+			),
+			'nav_category_images' => array(
+				'type'    => 'checkbox',
+				'label'   => __( 'Show featured images', 'industrypress' ),
+				'default' => true,
+				'show_if' => array( 'nav_category_posts', true ),
+			),
+		),
+	);
 	$sections['mobile_design'] = array(
 		'page'     => 'header',
 		'title'    => __( 'Mobile menu appearance', 'industrypress' ),

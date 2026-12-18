@@ -386,6 +386,12 @@ function industrypress_header_settings_sections( $sections ) {
 				'max'     => 64,
 				'unit'    => 'px',
 			),
+			'live_search'       => array(
+				'type'        => 'checkbox',
+				'label'       => __( 'Live search suggestions', 'industrypress' ),
+				'description' => __( 'Show up to five published articles and pages after two characters. Enter still opens the full search page.', 'industrypress' ),
+				'default'     => true,
+			),
 			'search_style'      => array(
 				'type'    => 'radio',
 				'label'   => __( 'Search button style', 'industrypress' ),

@@ -131,12 +131,13 @@ function industrypress_homepage_query_args( $section ) {
 				'date'          => 'DESC',
 			);
 			break;
+		case 'gallery':
 		case 'video':
 			$args['tax_query'] = array( // phpcs:ignore WordPress.DB.SlowDBQuery.slow_db_query_tax_query -- Single indexed taxonomy lookup.
 				array(
 					'taxonomy' => 'post_format',
 					'field'    => 'slug',
-					'terms'    => array( 'post-format-video' ),
+					'terms'    => array( 'post-format-' . $section['type'] ),
 				),
 			);
 			break;
@@ -341,8 +342,8 @@ function industrypress_homepage_section_footer( $section ) {
 	} elseif ( $section['tag'] ) {
 		$tag = get_term_by( 'slug', $section['tag'], 'post_tag' );
 		$url = $tag ? get_term_link( $tag ) : '';
-	} elseif ( 'video' === $section['type'] ) {
-		$url = get_post_format_link( 'video' );
+	} elseif ( in_array( $section['type'], array( 'video', 'gallery' ), true ) ) {
+		$url = get_post_format_link( $section['type'] );
 	} elseif ( 'page' === get_option( 'show_on_front' ) && get_option( 'page_for_posts' ) ) {
 		$url = get_permalink( get_option( 'page_for_posts' ) );
 	}

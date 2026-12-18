@@ -114,7 +114,7 @@ function industrypress_dynamic_css() {
 	) as $key ) {
 		$vars[ '--ip-' . str_replace( '_', '-', $key ) ] = $hex( $s[ $key ], '' );
 	}
-	foreach ( array( 'nav_item_spacing', 'nav_dropdown_width', 'mobile_item_padding', 'footer_column_gap', 'footer_heading_size', 'progress_height' ) as $key ) {
+	foreach ( array( 'nav_item_spacing', 'nav_dropdown_width', 'mobile_item_padding', 'footer_column_gap', 'footer_heading_size', 'progress_height', 'card_padding', 'button_padding' ) as $key ) {
 		$vars[ '--ip-' . str_replace( '_', '-', $key ) ] = $px( $s[ $key ] );
 	}
 	$heading_case = 'inherit' === $s['footer_heading_case'] ? $s['typo_headings']['transform'] : $s['footer_heading_case'];
@@ -122,7 +122,7 @@ function industrypress_dynamic_css() {
 
 	$css = ':root{' . industrypress_css_declarations( $vars ) . '}';
 
-	if ( 'auto' === $s['color_scheme'] ) {
+	if ( 'auto' === $s['color_scheme'] || $s['reader_theme'] ) {
 		$palette = industrypress_dark_palette();
 		foreach ( $palette as $key => $default ) {
 			$palette[ $key ] = $hex( $s[ 'dark_' . $key ] ?? '', $default );
@@ -132,12 +132,39 @@ function industrypress_dynamic_css() {
 			$dark['--industrypress-button-bg'] = $dark['--industrypress-accent'];
 			$dark['--industrypress-button-text'] = $dark['--industrypress-paper'];
 		}
-		$css .= '@media (prefers-color-scheme: dark){:root{' . industrypress_css_declarations( $dark ) . 'color-scheme:dark}}';
+		$dark_css = industrypress_css_declarations( $dark ) . 'color-scheme:dark;';
+		if ( 'auto' === $s['color_scheme'] ) {
+			$css .= '@media (prefers-color-scheme: dark){:root:not([data-ip-mode="light"]){' . $dark_css . '}}';
+		}
+		if ( $s['reader_theme'] ) {
+			$css .= ':root[data-ip-mode="dark"]{' . $dark_css . '}';
+		}
 	} elseif ( industrypress_is_dark_color( $vars['--industrypress-paper'] ) ) {
 		$css .= ':root{color-scheme:dark}';
 	}
 
+	$presets = array(
+		'editorial' => array( 'georgia', 'system' ),
+		'modern'    => array( 'helvetica', 'system' ),
+		'journal'   => array( 'palatino', 'georgia' ),
+	);
+	if ( isset( $presets[ $s['publication_type'] ] ) ) {
+		list( $title, $body ) = $presets[ $s['publication_type'] ];
+		foreach ( array( 'typo_headings', 'typo_article_title', 'typo_category_title' ) as $role ) {
+			$s[ $role ]['family'] = $title;
+		}
+		$s['typo_article_body']['family'] = $body;
+		$s['typo_body']['family'] = $body;
+	}
+	if ( is_category() ) {
+		$accent = sanitize_hex_color( get_term_meta( get_queried_object_id(), 'industrypress_accent', true ) );
+		if ( $accent ) {
+			$css .= '.category .site-main{--industrypress-accent:' . $accent . '}';
+		}
+	}
 	$css .= industrypress_typography_css( $s );
+	$css .= '@media(max-width:1024px){:root{--industrypress-gutter:' . $px( $s['tablet_gutter'] ) . '}}';
+	$css .= '@media(max-width:767px){:root{--industrypress-gutter:' . $px( $s['mobile_gutter'] ) . '}}';
 
 	/**
 	 * Filters the IndustryPress inline CSS.

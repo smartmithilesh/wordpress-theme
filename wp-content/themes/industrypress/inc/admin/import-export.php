@@ -142,6 +142,7 @@ add_action( 'admin_post_industrypress_import', 'industrypress_handle_import' );
  * Render the Import / Export page.
  */
 function industrypress_render_import_export_page() {
+	do_action( 'industrypress_import_tools' );
 	$action = admin_url( 'admin-post.php' );
 	?>
 	<div class="ip-grid ip-grid-2">

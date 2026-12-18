@@ -13,8 +13,27 @@
 		return;
 	}
 
+	let observer;
+	function observe() {
+		if ( ! window.IntersectionObserver ) return;
+		if ( observer ) observer.disconnect();
+		const target = document.querySelector( '[data-ip-load-more][data-mode="infinite"]' );
+		if ( ! target ) return;
+		observer = new IntersectionObserver( entries => {
+			if ( entries[0].isIntersecting && target.isConnected && ! target.hasAttribute( 'aria-busy' ) ) {
+				observer.unobserve( target );
+				target.dataset.auto = '1';
+				target.click();
+			}
+		}, { rootMargin: '120px' } );
+		observer.observe( target );
+	}
+	document.addEventListener( 'ip:listing', observe );
+	observe();
+
 	document.addEventListener( 'click', function ( event ) {
 		var button = event.target.closest ? event.target.closest( '[data-ip-load-more]' ) : null;
+		if ( button && button.hasAttribute( 'aria-busy' ) ) event.preventDefault();
 		if ( ! button || 'true' === button.getAttribute( 'aria-busy' ) ) {
 			return;
 		}
@@ -31,6 +50,8 @@
 
 		event.preventDefault();
 
+		var automatic = button.dataset.auto === '1';
+		delete button.dataset.auto;
 		var label = button.textContent;
 		button.setAttribute( 'aria-busy', 'true' );
 		button.textContent = button.getAttribute( 'data-loading' ) || label;
@@ -43,6 +64,7 @@
 				return response.text();
 			} )
 			.then( function ( html ) {
+				if ( ! list.isConnected ) return;
 				var doc = new window.DOMParser().parseFromString( html, 'text/html' );
 				var incoming = doc.querySelector( '[data-ip-posts]' );
 				if ( ! incoming ) {
@@ -68,7 +90,8 @@
 					wrap.parentNode.removeChild( wrap );
 				}
 
-				if ( first ) {
+				if ( next ) observe();
+				if ( first && ! automatic ) {
 					var focusable = first.querySelector( '.ip-card-title a, a[href]' );
 					if ( focusable ) {
 						focusable.focus();
@@ -76,6 +99,12 @@
 				}
 			} )
 			.catch( function () {
+				if ( ! button.isConnected ) return;
+				if ( automatic ) {
+					button.textContent = label;
+					button.removeAttribute( 'aria-busy' );
+					return;
+				}
 				window.location.href = url;
 			} );
 	} );

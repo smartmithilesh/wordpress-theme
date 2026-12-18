@@ -54,6 +54,11 @@ function industrypress_render_settings_forms( $page ) {
 			<?php endforeach; ?>
 
 			<div class="ip-savebar" data-ip-savebar>
+				<?php
+				if ( INDUSTRYPRESS_OPTION === $option ) {
+					industrypress_preview_button( $page );
+				}
+				?>
 				<span class="ip-savebar-status" data-ip-dirty-status aria-live="polite"></span>
 				<button type="submit" form="ip-reset-<?php echo esc_attr( $form_id ); ?>" class="button ip-button-quiet" data-ip-confirm="<?php esc_attr_e( 'Reset every setting on this page to its default value?', 'industrypress' ); ?>"><?php esc_html_e( 'Reset section', 'industrypress' ); ?></button>
 				<?php submit_button( __( 'Save settings', 'industrypress' ), 'primary', 'submit', false, array( 'id' => 'ip-submit-' . sanitize_html_class( $option ) ) ); ?>

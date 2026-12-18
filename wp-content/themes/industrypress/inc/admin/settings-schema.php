@@ -368,6 +368,7 @@ function industrypress_choices( $set ) {
 				'numbered'  => __( 'Numbered', 'industrypress' ),
 				'prev_next' => __( 'Older / newer links', 'industrypress' ),
 				'load_more' => __( 'Load more button', 'industrypress' ),
+				'infinite'  => __( 'Infinite scroll with manual fallback', 'industrypress' ),
 			);
 		case 'image_ratio':
 			return array(

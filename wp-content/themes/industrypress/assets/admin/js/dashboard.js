@@ -566,3 +566,36 @@
 		$( window ).on( 'hashchange', focusTarget );
 	} );
 }( jQuery ) );
+
+// Send only theme settings to a temporary preview without invoking options.php.
+document.querySelectorAll( '[data-ip-preview]' ).forEach( button => {
+	const dialog = button.nextElementSibling;
+	const frame = dialog.querySelector( 'iframe' );
+	button.addEventListener( 'click', () => {
+		const preview = document.createElement( 'form' );
+		preview.action = button.dataset.ipPreview;
+		preview.target = frame.name;
+		preview.method = 'post';
+		preview.hidden = true;
+		const add = ( name, value ) => {
+			const field = document.createElement( 'input' );
+			field.type = 'hidden';
+			field.name = name;
+			field.value = value;
+			preview.append( field );
+		};
+		add( 'ip_preview_nonce', button.dataset.token );
+		for ( const [ name, value ] of new FormData( button.form ) ) {
+			if ( name.startsWith( 'industrypress_options[' ) ) add( name, value );
+		}
+		document.body.append( preview );
+		dialog.showModal();
+		preview.submit();
+		preview.remove();
+	} );
+	dialog.querySelectorAll( '[data-size]' ).forEach( control => {
+		control.addEventListener( 'click', () => { frame.style.width = control.dataset.size; } );
+	} );
+	dialog.querySelector( '[data-close]' ).addEventListener( 'click', () => dialog.close() );
+	dialog.addEventListener( 'close', () => { frame.src = 'about:blank'; } );
+} );

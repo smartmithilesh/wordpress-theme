@@ -9,7 +9,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'INDUSTRYPRESS_VERSION', '1.2.0' );
+define( 'INDUSTRYPRESS_VERSION', '2.0.0' );
 
 $industrypress_inc = get_template_directory() . '/inc/';
 
@@ -27,10 +27,14 @@ require_once $industrypress_inc . 'frontend/dynamic-css.php';
 require_once $industrypress_inc . 'frontend/layout.php';
 require_once $industrypress_inc . 'frontend/social.php';
 require_once $industrypress_inc . 'frontend/header.php';
+require_once $industrypress_inc . 'frontend/category-previews.php';
 require_once $industrypress_inc . 'frontend/footer.php';
 require_once $industrypress_inc . 'frontend/post-layouts.php';
 require_once $industrypress_inc . 'frontend/homepage.php';
 require_once $industrypress_inc . 'frontend/single.php';
+require_once $industrypress_inc . 'frontend/live-search.php';
 require_once $industrypress_inc . 'enqueue.php';
 
+require_once $industrypress_inc . 'admin/publication-settings.php';
+require_once $industrypress_inc . 'frontend/publication.php';
 unset( $industrypress_inc );

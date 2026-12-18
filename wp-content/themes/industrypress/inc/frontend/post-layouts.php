@@ -145,6 +145,7 @@ function industrypress_claim_priority_image() {
  * @param array $args Card arguments.
  */
 function industrypress_card_category( $args ) {
+	$args['badge'] = apply_filters( 'industrypress_story_badge', $args['badge'], get_the_ID() );
 	if ( $args['badge'] ) {
 		echo '<span class="post-category ip-badge">' . esc_html( $args['badge'] ) . '</span>';
 		return;
@@ -377,15 +378,16 @@ function industrypress_pagination( $style = 'numbered' ) {
 		return;
 	}
 
-	if ( 'load_more' === $style ) {
+	if ( in_array( $style, array( 'load_more', 'infinite' ), true ) ) {
 		$next = get_next_posts_page_link( $wp_query->max_num_pages );
 		if ( get_query_var( 'paged' ) < $wp_query->max_num_pages && $next ) {
 			printf(
-				'<nav class="ip-load-more-wrap" aria-label="%1$s"><a class="ip-button ip-load-more" href="%2$s" data-ip-load-more data-loading="%3$s">%4$s</a></nav>',
+				'<nav class="ip-load-more-wrap" aria-label="%1$s"><a class="ip-button ip-load-more" href="%2$s" data-ip-load-more data-mode="%5$s" data-loading="%3$s">%4$s</a></nav>',
 				esc_attr__( 'Posts navigation', 'industrypress' ),
 				esc_url( $next ),
 				esc_attr__( 'Loading…', 'industrypress' ),
-				esc_html__( 'Load more', 'industrypress' )
+				esc_html__( 'Load more', 'industrypress' ),
+				esc_attr( $style )
 			);
 		}
 		return;

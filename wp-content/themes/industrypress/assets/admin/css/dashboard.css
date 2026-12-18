@@ -1910,3 +1910,10 @@ body.industrypress-dashboard #wpbody-content > .update-nag {
 		animation: none !important;
 	}
 }
+
+.ip-preview-dialog { width: 94vw; height: 90vh; border: none; padding: 0; background: #e3e7ed; border-radius: 8px; }
+.ip-preview-dialog::backdrop { background: rgb(10 22 36 / 65%); }
+.ip-preview-dialog[open] { display: flex; flex-direction: column; }
+.ip-preview-dialog iframe { width: 100%; max-width: 100%; flex: 1; margin-inline: auto; background: white; }
+.ip-device-bar { background: white; padding: 12px; display: flex; gap: 6px; flex-wrap: wrap; }
+.ip-device-bar [data-close] { margin-inline-start: auto; }

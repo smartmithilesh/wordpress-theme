@@ -6,6 +6,7 @@
  */
 
 $industrypress_s = industrypress_get_settings();
+do_action( 'industrypress_before_footer' );
 
 if ( $industrypress_s['footer_enabled'] ) :
 	$industrypress_layouts = industrypress_footer_layouts();
